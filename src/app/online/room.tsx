@@ -15,7 +15,8 @@ import { AnswerForm, ClueForm, Clues, Discuss, Guess, nameOf, Pick, Result, Role
 import { SettingsForm } from '@/ui/SettingsForm';
 import { C, F, plume } from '@/ui/theme';
 
-export const SITE = 'https://gleidisonjr.github.io/bicao';
+/** Endereço público da versão web. Vazio: o convite leva só o código. */
+const SITE: string = '';
 
 export default function RoomScreen() {
   useKeepAwake();
@@ -70,7 +71,7 @@ export default function RoomScreen() {
   const move = session.get()!.move.bind(session.get());
 
   const share = async () => {
-    const message = t('shareText', { code, url: `${SITE}/?sala=${code}` });
+    const message = t('shareText', { code }) + (SITE ? ` ${SITE}/?sala=${code}` : '');
     if (Platform.OS !== 'web') return void Share.share({ message }).catch(() => {});
     if (typeof navigator !== 'undefined' && 'share' in navigator && /Mobi/.test(navigator.userAgent))
       return void navigator.share({ text: message }).catch(() => {});

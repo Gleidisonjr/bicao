@@ -133,7 +133,7 @@ const en: typeof pt = {
   noServer: "Couldn't connect. Check your internet and try again.",
   roomCode: 'Room code',
   share: 'Invite people',
-  shareText: 'Join my Bicão room! Code {{code}}: {{url}}',
+  shareText: 'Join my Bicão room! Code: {{code}}',
   copied: 'Copied',
   waitHost: 'Waiting for the room creator to start.',
   waitNext: 'The round has started. You join the next one.',

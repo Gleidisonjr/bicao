@@ -131,7 +131,7 @@ export default {
   noServer: 'Não consegui conectar. Confira sua internet e tente de novo.',
   roomCode: 'Código da sala',
   share: 'Chamar a turma',
-  shareText: 'Entra na minha sala do Bicão! Código {{code}}: {{url}}',
+  shareText: 'Entra na minha sala do Bicão! Código: {{code}}',
   copied: 'Copiado',
   waitHost: 'Esperando quem criou a sala começar.',
   waitNext: 'A rodada já começou. Você entra na próxima.',

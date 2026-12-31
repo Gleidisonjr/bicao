@@ -52,18 +52,48 @@ for name in ("Ana", "Bia", "Caio"):
 sh("shell", "input", "keyevent", "111")
 time.sleep(1)
 shot("2-jogadores")
+
+
+def convites():
+    """Cada pessoa pega o celular, segura o convite e passa adiante."""
+    for _ in range(3):
+        tap(w("Sou eu, ", "me, "))
+        x, y = find(w("Segure para abrir", "Hold to open"))
+        p = subprocess.Popen(["adb", "shell", "input", "swipe", str(x), str(y), str(x), str(y), "2500"])
+        time.sleep(1.5)
+        shot("3-convite")
+        p.wait()
+        time.sleep(0.6)
+        tap(w("Já vi", "Got it"))
+
+
 tap(w("Começar", "Start"))
-for _ in range(3):
-    tap(w("Sou eu", "It's me").replace("'", "&apos;") if english else "Sou eu")
-    x, y = find(w("Segure para abrir", "Hold to open"))
-    p = subprocess.Popen(["adb", "shell", "input", "swipe", str(x), str(y), str(x), str(y), "2500"])
-    time.sleep(1.5)
-    shot("3-convite")
-    p.wait()
-    time.sleep(0.6)
-    tap(w("Já vi", "Got it"))
+convites()
 find(w("Ir para a vota", "Go to the vote"))
 shot("4-conversa")
+
+tap(w("Voltar", "Back"))
+tap(w("Sair", "Leave\""))
+tap(w("Desenho", "Drawing"))
+tap(w("Começar", "Start"))
+convites()
+x, y = find(w("Um traço só", "One stroke only"))
+sh("shell", "input", "swipe", str(x - 200), str(y + 350), str(x + 200), str(y + 600), "600")
+find(w("Valer este", "Keep this"))
+shot("5-desenho")
+tap(w("Valer este", "Keep this"))
+find(w("Fino", "Thin"))
+
+tap(w("Voltar", "Back"))
+tap(w("Sair", "Leave\""))
+tap(w("Voltar", "Back"))
+tap(w("Jogar online", "Play online"))
+tap(w("Como te chamam", "What people call you"))
+sh("shell", "input", "text", "Ana")
+tap(w("Criar sala", "Create a room"))
+tap(w("Criar sala", "Create a room")) if w("Criar sala", "Create a room") in tree() else None
+find(w("Código da sala", "Room code"), 25)
+shot("6-sala-online")
 if not sh("shell", "pidof", PKG).stdout.strip():
     sys.exit("o app caiu")
 print("ok")
