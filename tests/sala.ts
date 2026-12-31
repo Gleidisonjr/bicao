@@ -16,7 +16,7 @@ export const until = async (what: string, ok: () => boolean, ms = 20000) => {
 
 export async function playOnline(url: string, broker = 0) {
   const code = makeCode(broker);
-  const settings = { ...defaultSettings, categories: ['food'], typedClues: true };
+  const settings = { ...defaultSettings, categories: ['food'], typedClues: true, guard: true, ally: true, vip: true };
   const host = new HostRoom(code, new MqttSocket(url), newKeys(), 'Ana', settings, () => CATEGORIES);
   await until('anfitrião conectar', () => host.view().net === 'online');
   const guests = ['Bia', 'Caio', 'Bia'].map((n) => new GuestRoom(code, new MqttSocket(url), newKeys(), n));

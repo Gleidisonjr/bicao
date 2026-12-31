@@ -1,15 +1,20 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useSyncExternalStore } from 'react';
 import { Platform } from 'react-native';
-import { CATEGORIES, type CustomWord } from '@/data/categories';
+import { CATEGORIES, CUSTOM_ID, type CustomWord } from '@/data/categories';
 import { defaultSettings } from '@/game/engine';
 import type { Lang, Settings } from '@/game/types';
 import type { HostSnapshot } from '@/online/room';
+import { emptyDossier, type Dossier } from './dossier';
 
 export type LocalPlayer = { id: string; name: string; color: number };
 export type Prefs = {
   lang: Lang | null;
   haptics: boolean;
+  sound: boolean;
+  dossier: Dossier;
+  /** Quantas categorias existiam ao salvar: as novas entram ligadas. */
+  known: number;
   words: CustomWord[];
   players: LocalPlayer[];
   local: Settings;
@@ -25,6 +30,9 @@ const all = CATEGORIES.map((c) => c.id);
 const initial: Prefs = {
   lang: null,
   haptics: true,
+  sound: true,
+  dossier: emptyDossier,
+  known: CATEGORIES.length,
   words: [],
   players: [],
   local: { ...defaultSettings, categories: all },
@@ -67,12 +75,19 @@ export async function loadPrefs() {
   try {
     const saved = await read();
     if (saved) {
+      const fresh = saved.known !== CATEGORIES.length;
       value = {
         ...initial,
         ...saved,
         local: { ...initial.local, ...saved.local },
         online: { ...initial.online, ...saved.online },
+        known: CATEGORIES.length,
       };
+      if (fresh) {
+        const every = value.words.length ? [...all, CUSTOM_ID] : all;
+        value.local = { ...value.local, categories: every };
+        value.online = { ...value.online, categories: every };
+      }
     }
   } catch {
     // Dados ilegíveis: começa do zero.

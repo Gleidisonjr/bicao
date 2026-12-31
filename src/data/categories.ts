@@ -1,4 +1,5 @@
-import type { Category, L, QuestionKind } from '../game/types';
+import type { Category, L, Lang, QuestionKind } from '../game/types';
+import { BASE_ART, EXTRA, NEW_CATEGORIES } from './extra';
 import { QUESTIONS } from './questions';
 import { WORDS } from './words';
 
@@ -17,14 +18,24 @@ const META: [string, string, string, string][] = [
   ['work', 'Trabalho', 'Work', 'briefcase-outline'],
 ];
 const KIND: Record<string, QuestionKind> = { t: 'text', s: 'score', e: 'emoji' };
-const rows = (raw: string) => raw.trim().split('\n').map((r) => r.split('|').map((x) => x.trim()));
+const rows = (raw = '') => (raw.trim() ? raw.trim().split('\n').map((r) => r.split('|').map((x) => x.trim())) : []);
 const l = (pt: string, en: string): L => ({ pt, en });
 
-export const CATEGORIES: Category[] = META.map(([id, pt, en, icon]) => ({
+const art = (raw: string) => raw.split(',').map(Number);
+const base = Object.fromEntries(Object.entries(BASE_ART).map(([id, raw]) => [id, raw.split(';').map(art)]));
+
+export const CATEGORIES: Category[] = [...META, ...NEW_CATEGORIES].map(([id, pt, en, icon]) => ({
   id,
   icon,
   name: l(pt, en),
-  words: rows(WORDS[id]).map(([wp, we, hp, he], i) => ({ id: `${id}-w${i}`, word: l(wp, we), hint: l(hp, he) })),
+  words: [
+    ...rows(WORDS[id]).map(([wp, we, hp, he], i) => ({
+      id: `${id}-w${i}`,
+      word: { ...l(wp, we), art: base[id][i] },
+      hint: l(hp, he),
+    })),
+    ...rows(EXTRA[id]).map(([w, h, a]) => ({ id: `${id}-${w}`, word: { ...l(w, w), art: art(a) }, hint: l(h, h), ptOnly: true })),
+  ],
   questions: rows(QUESTIONS[id]).map(([k, rp, re, fp, fe], i) => ({
     id: `${id}-q${i}`,
     kind: KIND[k],
@@ -48,4 +59,9 @@ export function customCategory(words: CustomWord[]): Category {
     questions: [],
   };
 }
-export const withCustom = (words: CustomWord[]) => (words.length ? [...CATEGORIES, customCategory(words)] : CATEGORIES);
+/** Em inglês ficam só as palavras traduzidas. */
+const ENGLISH = CATEGORIES.map((c) => ({ ...c, words: c.words.filter((w) => !w.ptOnly) })).filter((c) => c.words.length);
+export const library = (words: CustomWord[], lang: Lang) => {
+  const list = lang === 'en' ? ENGLISH : CATEGORIES;
+  return words.length ? [...list, customCategory(words)] : list;
+};

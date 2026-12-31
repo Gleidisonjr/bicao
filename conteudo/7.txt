@@ -1,0 +1,376 @@
+# places|x|x|x
+Delegacia|boletim|🚓🏢
+Prefeitura|protocolo|🏛️📄
+Correios|fila|📦🏤
+Rodoviária|plataforma|🚌🏢
+Porto|navio|🚢⚓
+Farol|gira|🗼🌊
+Restaurante|conta|🍽️🏠
+Lanchonete|balcão|🍔🏪
+Pizzaria|forno|🍕🏠
+Churrascaria|plaquinha|🥩🔴
+Sushi bar|esteira|🍣🏮
+Bar|mesa|🍻
+Boate|escuro|🪩
+Igreja|sino|⛪
+Mesquita|tapete|🕌
+Sinagoga|sábado|🕍
+Templo budista|incenso|🛕🪷
+Teatro|cortina|🎭
+Planetário|teto|🌌🏛️
+Observatório|noite|🔭🌌
+Jardim botânico|estufa|🌺🏡
+Parque|piquenique|🌳🧺
+Praça|banco|⛲🌳
+Chafariz|moeda|⛲
+Coreto|banda|🎺🏛️
+Ciclovia|pedestre no meio|🚲🛣️
+Parquinho|areia|🛝🧒
+Creche|choro|👶🏫
+Universidade|xerox|🎓🏛️
+Laboratório de exame|jejum|🩸🧪
+Consultório do dentista|motorzinho|🦷😨
+Pronto-socorro|espera|🚑⏳
+Maternidade|vidro|👶🏥
+Asilo|bingo|👵🏠
+Escritório|café|🏢☕
+Fábrica|chaminé|🏭
+Galpão|eco|🏭📦
+Sítio|galinha|🏡🐔
+Curral|cheiro|🐄🚪
+Celeiro|feno|🌾🏚️
+Estábulo|ferradura|🐴🏚️
+Vinícola|barril|🍷🍇
+Pesqueiro|pague|🎣🏡
+Clube|carteirinha|🏊🎾
+Piscina pública|exame|🏊👨‍👩‍👧
+Sauna|vapor|🧖
+Spa|pepino|💆🥒
+Hotel fazenda|cavalo|🏨🐴
+Pousada|café da manhã|🏡🥐
+Resort|pulseirinha|🏖️🍹
+Trailer|estrada|🚐🏕️
+Camping lotado|fila do banho|🏕️🚿
+Cabana|lareira|🛖🔥
+Iglu|gelo|🧊🏠
+Palácio|colunas|🏰✨
+Torre|alto|🗼
+Ruínas|pedras|🏛️🪨
+Masmorra|corrente|🏰⛓️
+Prisão|grades|⛓️🏢
+Tribunal|silêncio|⚖️🏛️
+Zona rural|galo|🌾🐓
+Vila|todos se conhecem|🏘️
+Beco|escuro|🌑🧱
+Esquina|vira|🏙️↪️
+Beira da estrada|caldo de cana|🛣️🥤
+Posto de saúde|vacina|🏥💉
+Lan house|corujão|💻🎮
+Locadora|segunda-feira|📼🏪
+Fliperama antigo|ficha|🕹️🪙
+Loja de brinquedo|birra|🧸🏪
+Praça de alimentação|mesa vaga|🍔🍟
+Escada rolante|direita|🛗🛍️
+Elevador quebrado|escada|🛗❌
+Terraço|vento|🏢🌬️
+Cachoeira escondida|trilha|💦🌳
+Polo Norte|duendes|🎅❄️
+Selva|mosquito|🌴🐒
+Fundo do mar|escuro|🌊🐙
+Lua, o lugar|bandeira|🌕🚩
+Set de filmagem|silêncio!|🎬🎥
+Bastidores|correria|🎭🚪
+Camarim|espelho com luz|🪞💡
+Cabine telefônica|vermelha|📞🇬🇧
+Quarto de hotel|cartão|🏨🛏️
+Banheiro químico|respira|🚽🎪
+# christmas|x|x|x
+Lista de presentes|fui bom|📜🎁
+Carta para o Papai Noel|gelo|✉️🎅
+Mamãe Noel|biscoitos|🤶
+Papai Noel do shopping|fila|🎅🛍️
+Saco de presentes|costas|🎅🎁
+Gorro de Natal|vermelho|🎅🧢
+Amigo oculto|papel|🎁❓
+Presente repetido|troca|🎁🎁
+Meias de presente|de novo?|🧦🎁
+Farofa de Natal|passas|🌾🎄
+Tender|cravinho|🍖🍯
+Chester|o que é?|🍗❓
+Salpicão|maionese|🥗🍗
+Arroz à grega|colorido|🍚🫑
+Pernil|sanduíche no dia seguinte|🍖🥪
+Bacalhau|cheiro|🐟🧂
+Nozes|quebra|🌰🔨
+Fruta cristalizada|tira do panetone|🍬🍞
+Chocotone|melhor que o outro|🍫🍞
+Frutas da ceia|enfeite|🍇🍍
+Casinha de biscoito|telhado de glacê|🍪🏠
+Bengala doce|listras|🍬❤️
+Lareira|estala|🔥🧦
+Anjo da árvore|topo|👼🎄
+Festão|brilha|✨🎄
+Árvore de plástico|caixa|🎄📦
+Gato na árvore|bolinhas no chão|🐈🎄
+Globo de neve|chacoalha|🔮❄️
+Sinos de Natal|blim blom|🔔🎄
+Missa do Galo|meia-noite|⛪🐓
+Três Reis Magos|estrela|👑🐫
+Manjedoura|palha|👶🌾
+Boa ação|coração|🤝❤️
+Especial de fim de ano|Roberto|📺🎤
+Então é Natal|todo ano|🎶🎄
+Sobra da ceia|dia 25|🍗📦
+Família reunida|barulho|👨‍👩‍👧‍👦🎄
+E os namoradinhos?|tia|👵❓
+Cochilo depois da ceia|sofá|😴🍗
+Retrospectiva|ano|📺📅
+Resolução de Ano-Novo|janeiro esquece|📝🎆
+Natal no calor|neve de algodão|🎅☀️
+# games|x|x|x
+Mortal Kombat|finaliza|🥊🐉
+Sonic correndo|anéis|🦔💨
+Donkey Kong|barril|🦍🛢️
+Among Us|suspeito|🧑‍🚀🔪
+Roblox|blocos|🟥🎮
+Fifa|briga entre amigos|⚽🎮
+Mario Kart|casco|🏎️🐢
+Angry Birds|estilingue|🐦😡
+Candy Crush|vidas|🍬📱
+Fruit Ninja|corta|🍉🗡️
+Jogo da cobrinha|parede|🐍📱
+Campo minado|bandeirinha|💣🚩
+Paciência|computador do trabalho|🃏💻
+Detetive|castiçal|🔍🏠
+War|conquistar|🗺️🎲
+Imagem e Ação|rabisco|✍️⏳
+Jogo da vida|carrinho|🚗👶
+Perfil|dicas|❓👤
+Xadrez, o xeque-mate|rei|♟️👑
+Peão|frente|♟️
+Pôquer|cara séria|🃏😐
+Buraco|canastra|🃏👵
+Vinte e um|estoura|🃏2️⃣
+Caxeta|valendo bala|🃏🍬
+Truco, seis!|grito|🃏📢
+Sudoku|nove|🔢🧩
+Palavras cruzadas|vertical|📰✏️
+Caça-palavras|diagonal|🔤🔍
+Jogo da memória|pares|🃏🧠
+Pega-vareta|não treme|🥢😬
+Torre de blocos|cai|🧱🫣
+Batalha naval|água|🚢💥
+Tiro ao pato|parque|🦆🎯
+Máquina de pelúcia|quase!|🧸🕹️
+Pinball|bolinha|🕹️🔴
+Hóquei de mesa|disco|🏒🕹️
+Karaokê no videogame|nota|🎤🎮
+Lag|travou|🐌🎮
+Vida extra|cogumelo|❤️➕
+Game over|de novo|💀🎮
+Fase da água|odiada|🌊🎮
+Tutorial do jogo|pular|📖🎮
+Salvar o jogo|antes do chefão|💾🎮
+Código secreto|cima, cima|🔢🤫
+Assoprar a fita|funcionava|🌬️📼
+Controle desconectado|desculpa|🎮🔌
+Tela dividida|não olha a minha|📺✂️
+RPG de mesa|dado de vinte|🎲🐉
+Masmorras e dragões|mestre|🐉🏰
+Escape room|sessenta minutos|🔐⏳
+Paintball|roxo|🔫🎨
+Boliche errado|canaleta|🎳😩
+# music|x|x|x
+Guitarra|solo|🎸
+Baixo|ninguém nota|🎸🔉
+Teclado musical|demo|🎹
+Saxofone|sexy|🎷
+Trompete|bochecha|🎺
+Triângulo|forró|🔺🎶
+Zabumba|baião|🥁🌵
+Cavaquinho|pequeno|🎸🤏
+Ukulele|Havaí|🎸🌺
+Harpa|anjo|👼🎶
+Gaita|bolso|🎶👄
+Gaita de foles|saia|🎶🏴
+Chocalho|bebê|🪇
+Reco-reco|raspa|🎶🪵
+Castanhola|Espanha|🪇💃
+Sino musical|badalar|🔔🎶
+Orquestra|terno preto|🎻🎺
+Partitura|bolinhas|🎼
+Nota musical|dó|🎵
+Metrônomo|tic-tac|🎵⏱️
+Afinador|corda|🎸📟
+Palheta|sempre some|🎸🔺
+Caixa de som no ombro|anos 80|📻🕺
+Toca-discos|agulha|💿🎶
+Walkman|fita|📼🎧
+Jukebox|moeda|🎶🪙
+Rock in Rio|lama|🎸🏟️
+Festival de música|pulseira|🎪🎶
+Grade do show|chegar cedo|🎤🙌
+Cambista|mais caro|🎫💸
+Fã-clube|cartaz|👯💖
+Tietagem|grito|😱💖
+Playback|disfarça|🎤🤥
+Desafinar|ouvido|🎤😖
+Aquecer a voz|mi mi mi|🎤🔥
+Dupla sertaneja|primeira e segunda voz|🤠🤠
+Música chiclete|não sai da cabeça|🎶🍬
+Música de elevador|baixinha|🛗🎶
+Música de espera|sua ligação é importante|📞🎶
+Jingle|propaganda|🎶📺
+Trilha sonora|filme|🎶🎬
+Vinheta|curtinha|🎶⏱️
+Ringtone|vergonha|📱🎶
+Air guitar|sem instrumento|🎸👻
+Headbanging|pescoço|🤘💇
+Moonwalk|para trás|🕺🌙
+Breakdance|cabeça no chão|🕺🔄
+Balé|coque|🩰
+Tango|rosa na boca|💃🌹
+Salsa|quadril|💃🔥
+Valsa vienense|um, dois, três|💃🎻
+Sapateado|barulho|👞🎶
+Dança do ventre|umbigo|💃🧿
+Macarena|braços|💃🙆
+Ragatanga|asserehê|💃🔢
+Reggae|devagar|🎶🌴
+Reggaeton|latino|💃🌴
+Jazz|improviso|🎷🌃
+Blues|triste|🎸😢
+Heavy metal|preto|🤘⚫
+Punk|moicano|🎸😡
+Emo|franja|🖤💇
+K-pop|coreografia|🎤💖
+Música clássica|sono|🎻🎼
+Gospel|igreja|🎶⛪
+Eletrônica|pulsa|🎧🔊
+Beatles|faixa de pedestre|🎸🇬🇧
+Elvis Presley|topete|🕺🎸
+Roberto Carlos|azul|🎤🌹
+Raul Seixas|maluco|🎸👁️
+Tim Maia|mais grave!|🎤🔊
+Rita Lee|ruiva|🎤👩‍🦰
+Chico Buarque|olhos|🎸👀
+Mamonas Assassinas|Brasília amarela|🚗🎸
+Legião Urbana|Faroeste|🎸📜
+# travel|x|x|x
+Check-in|janela ou corredor|🧳📱
+Embarque|última chamada|✈️📢
+Portão de embarque|mudou|🚪✈️
+Raio-X do aeroporto|tira o cinto|🧳🩻
+Detector de metais|apita|🚨🧍
+Bagagem de mão|pesa|🧳⚖️
+Excesso de bagagem|roupa em cima|🧳👕
+Mala de rodinha|calçada|🧳🛞
+Mala perdida|chora|🧳❓
+Free shop|perfume|🛍️✈️
+Visto|entrevista|📄🛂
+Alfândega|declarar|🛂😰
+Câmbio|dólar|💱
+Dólar|subiu|💵📈
+Escala|chão do aeroporto|✈️⏳
+Voo cancelado|balcão|✈️❌
+Assento do meio|cotovelo|💺😖
+Janela do avião|asa|💺☁️
+Saída de emergência|espaço|🚪💺
+Saquinho de enjoo|torcer para não|🛍️🤢
+Fone do avião|dois furos|🎧✈️
+Jet lag|três da manhã|😵⏰
+Aluguel de carro|risco|🚗🔑
+Road trip|playlist|🚗🎶
+Já chegou?|criança|🚗🧒
+Parada no posto|coxinha|⛽🥟
+Placa de cidade|foto|🪧📸
+Pau de selfie|braço longo|🤳📏
+Foto segurando o monumento|perspectiva|📸🗼
+Cartão-postal|selo|🏞️✉️
+Ímã de lembrança|geladeira|🧲🏝️
+Chaveiro|chacoalha|🔑🎁
+Barraca|estacas|⛺
+Saco de dormir|lagarta|🛌🐛
+Repelente|cheiro|🧴🦟
+Filtro solar na cara|branco|🧴😶
+Queimadura de sol|camarão|🦐☀️
+Marca de biquíni|orgulho|👙☀️
+Castelo de areia|onda|🏰🏖️
+Guarda-sol|voa|⛱️
+Cadeira de praia|fecha errado|🏖️🪑
+Boia de flamingo|foto|🦩🛟
+Boia de braço|criança|🛟💪
+Óculos de natação|marca|🥽🏊
+Pé de pato|andar para trás|🐸🤿
+Snorkel|água salgada|🤿🐠
+Raquete e bolinha|cuidado com a cabeça|🎾🏖️
+Água-viva na praia|corre|🪼😱
+Isopor na praia|farofa|🧊🏖️
+Farofeiro|frango|🍗🏖️
+Passeio de buggy|com emoção|🚙🏜️
+Passeio de escuna|música ao vivo|⛵🎶
+Banana boat|cair|🍌🌊
+Tirolesa|grito|🌳😱
+Mirante|vista|🔭🏞️
+Safári|jipe|🚙🦁
+Aurora na Islândia|frio|🌌🥶
+Gôndola|remador|🛶🎶
+Excursão de terceira idade|bingo no ônibus|👵🚌
+Mochileiro|barba|🎒🧔
+Intercâmbio|família nova|🎓✈️
+Aplicativo de tradução|vergonha|📱🗣️
+Placa de quilômetro|falta muito|🪧🛣️
+Volta das férias|caixa de entrada|🧳😭
+# work|x|x|x
+Bater ponto|minuto|⏰👆
+Segunda-feira|de novo|📅😩
+Sexta casual|bermuda não|👖📅
+Reunião de alinhamento|alinhar o quê?|👥📐
+Apresentação de slides|próximo|📊👉
+Microfone aberto|cachorro|🎙️🐕
+Fundo de tela falso|orelha some|💻🏝️
+Prazo|ontem|⏳😰
+Meta|dobrar|🎯📈
+Bônus|dezembro|💰🎉
+Promoção no trabalho|mais trabalho|⬆️💼
+Demissão por justa causa|motivo|📦🚪
+Primeiro dia de trabalho|crachá|😬💼
+Carteira de trabalho|azul|📘💼
+Greve|cartaz|🪧✊
+Atestado|segunda-feira|📄🤒
+Marmita roubada|geladeira|🍱🕵️
+Geladeira da firma|etiqueta|🧊🏷️
+Garrafa de café vazia|quem foi?|☕❌
+Bebedouro da firma|fofoca|💧🤫
+Aniversário na firma|vaquinha do bolo|🎂💼
+Amigo secreto da firma|limite de preço|🎁💼
+Confraternização|open bar|🍻💼
+RH|sala|👥🚪
+Dinâmica de grupo|vergonha|👥🎈
+Processo seletivo|cinco etapas|📄🔢
+Qual seu maior defeito?|perfeccionista|🤔💼
+Inglês avançado|mais ou menos|🇬🇧😅
+Terno emprestado|manga|🤵📏
+Cartão de visita|gaveta|💳👔
+Pasta executiva|vazia?|💼
+Cadeira de escritório|girar|💺🔄
+Grampeador da firma|sumiu|📎🔍
+Post-it|amarelo|🗒️🟨
+Quadro branco|caneta seca|⬜🖊️
+Arquivo final final 2|versão|📁🔁
+Excel travado|não salvou|📊😱
+Responder a todos|desastre|📧😱
+E-mail sem anexo|segue anexo|📧📎
+Assinatura de e-mail|atenciosamente|📧✍️
+Colega que assobia|fone|😗🎧
+Ar-condicionado da firma|guerra|❄️⚔️
+Escala seis por um|domingo|📅😩
+Pausa para o almoço|cochilo no carro|🍽️⏰
+Trabalho remoto|câmera desligada|🏠💻
+Coworking|café grátis|💻☕
+Startup|puff|🚀💻
+Sócio|metade|🤝💼
+Falência|portas|📉🚪
+Plano de carreira|escada|📈🪜
+Networking|cartão|🤝📇
+Trabalho voluntário|coração|🤝❤️

@@ -17,7 +17,7 @@ writeFileSync('dist/index.html', html);
 copyFileSync('assets/icon.png', 'dist/icon.png');
 writeFileSync('dist/.nojekyll', '');
 // App de página única: cada rota direta precisa do mesmo HTML.
-for (const r of ['404', 'online', 'online/room', 'local/setup', 'local/round', 'how', 'words', 'options']) {
+for (const r of ['404', 'online', 'online/room', 'local/setup', 'local/round', 'how', 'words', 'options', 'tv', 'dossie']) {
   if (r.includes('/')) mkdirSync('dist/' + r.split('/')[0], { recursive: true });
   writeFileSync(`dist/${r}.html`, html);
   if (r === 'online') {

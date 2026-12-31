@@ -1,0 +1,455 @@
+# kids|Infância|Childhood|teddy-bear
+Pipa|vento|🪁
+Bolinha de gude|círculo|🔵🟢
+Pião|roda|🌀🪵
+Peteca de penas|tapa|🏸
+Bambolê|cintura|⭕💃
+Corda de pular|contar|🏃➰
+Amarelinha|céu|🔢🦶
+Pega-pega|está com você|🏃🏃‍♀️
+Polícia e ladrão|esconder|👮🏃
+Cabo de guerra|puxar|🪢💪
+Cabra-cega|venda|🐐🙈
+Batata quente|música para|🥔🔥
+Passa anel|mãos|💍🙌
+Telefone sem fio|cochicho|👂📞
+Morto-vivo|abaixa|🧟⬇️
+Estátua|não se mexe|🗽🚫
+Dança da laranja|testa|🍊💃
+Corrida do saco|pular|🏃👜
+Ovo na colher|equilíbrio|🥚🥄
+Pau de sebo|escorrega|🪵⬆️
+Balanço|empurra|🧒🌳
+Escorregador|desce|🛝
+Gangorra|sobe e desce|⚖️🧒
+Gira-gira|tontura|😵‍💫🔄
+Trepa-trepa|ralado|🧗🧒
+Carrossel|cavalinho|🎠
+Roda-gigante|lá em cima|🎡
+Bate-bate|trombada|🚗💥
+Algodão-doce|gruda|☁️🍬
+Maçã do amor|dente|🍎🍯
+Pescaria|prenda|🎣
+Boneca|penteado|🪆
+Urso de pelúcia|abraço|🧸
+Carrinho|tapete|🚗🧒
+Blocos de montar|pisar dói|🧱🦶
+Ioiô|sobe e desce|🪀
+Cubo mágico|cores|🟥🟦
+Massinha de modelar|dedos|🎨✋
+Pistola de água|molhar|🔫💦
+Bexiga d'água|estourar|🎈💦
+Bolha de sabão|sopro|🫧
+Fantoche|mão|🧦👀
+Marionete|fios|🪆🧵
+Aviãozinho|colherada|✈️🥄
+Chupeta|largar|👶😭
+Mamadeira|leite|🍼
+Naninha|dormir|👶🧸
+Bicho-papão|armário|👹🚪
+Fada do dente|moeda|🧚🦷
+Coelhinho da Páscoa|pegadas|🐰🥚
+Ovo de Páscoa|embrulho|🥚🍫
+Dia das Crianças|outubro|🧒🎁
+Cantiga de ninar|dormir|🎶😴
+Atirei o pau no gato|cantiga|🐱🎶
+Ciranda|mãos dadas|💃👧
+Conto de fadas|era uma vez|📖🧚
+Chapeuzinho Vermelho|vovó|👧🐺
+Três porquinhos|sopro|🐷🏠
+Branca de Neve|maçã|🍎👸
+Cinderela|meia-noite|👠🕛
+Bela Adormecida|cem anos|👸😴
+Rapunzel|trança|👸🏰
+João e Maria|migalhas|🍬🏠
+Pinóquio|nariz|🤥
+Patinho feio|rejeitado|🐥🦢
+Peter Pan|não crescer|🧚🏴‍☠️
+Pequena Sereia|voz|🧜‍♀️
+Aladim|três|🧞
+João e o pé de feijão|gigante|🫘🌱
+A cigarra e a formiga|inverno|🦗🐜
+A lebre e a tartaruga|corrida|🐇🐢
+Gibi|quadrinhos|📖💥
+Álbum de figurinhas|repetida|📖⚽
+Figurinha repetida|troca|🃏🔁
+Bafo|palma|🃏👋
+Tazo|salgadinho|🪙🍟
+Tamagotchi|morreu|🥚📟
+Geloucos|refrigerante|👾🥤
+Walkie-talkie|câmbio|📻🗣️
+Patins em linha|tombo|🛼🩹
+Bicicleta sem rodinha|soltar|🚲😬
+Joelho ralado|chorar|🦵🩹
+Castigo|cantinho|😔🧱
+Chinelada|corre|🩴😱
+Mesada|cofrinho|💰🧒
+Colônia de férias|crachá|🏕️🧒
+Acampamento no quintal|lanterna|⛺🏡
+Festa do pijama|não dorme|🛌🎉
+Cabana de lençol|sala|⛺🛋️
+Desenho animado|manhã|📺🧒
+Sessão da Tarde|sofá|📺🍿
+Boneco de palha|corvo|🌾👤
+Dado|sorte|🎲
+Baralho|embaralhar|🃏
+Dama|preto e branco|⚫⚪
+Bingo|gritar|🔢🎱
+Stop|adedonha|✋🔤
+Mímica|sem falar|🤐🙌
+Pular carniça|costas|🐸🧒
+Carrinho de rolimã|ladeira|🛞🪵
+Estilingue|elástico|🏹🪨
+Casinha|panelinha|🏠🍳
+Tererê|cabelo colorido|💇🌈
+# food|Comida|Food|x
+Arroz|todo dia|🍚
+Feijão|caldo|🫘
+Arroz com feijão|dupla|🍚🫘
+Bife|acebolado|🥩
+Bife à milanesa|empanado|🥩🍞
+Frango assado|domingo|🍗
+Frango frito|balde|🍗🪣
+Linguiça|churrasco|🌭🔥
+Picanha|gordura|🥩🔥
+Costela|desmancha|🍖
+Bacon|crocante|🥓
+Presunto|sanduíche|🥪
+Mortadela|mercado municipal|🥪🏛️
+Salsicha em lata|abridor|🥫🌭
+Ovo frito|gema mole|🍳
+Ovo cozido|casca|🥚
+Omelete|vira|🍳🧀
+Batata frita|roubar uma|🍟
+Batata recheada|papel-alumínio|🥔
+Purê de batata|amassar|🥔🥄
+Batata-doce|academia|🍠
+Mandioca|três nomes|🍠🔪
+Farofa|suja|🥣🌾
+Farinha|branco|🌾
+Vinagrete|churrasco|🍅🧅
+Maionese|verão, cuidado|🥔🥛
+Ketchup|bate no fundo|🍅
+Mostarda|amarelo|🌭🟡
+Molho de tomate|mancha|🥫🍅
+Molho shoyu|sushi|🍣🥢
+Pimenta-malagueta|arde|🌶️🔥
+Sal|pitada|🧂
+Alho|vampiro|🧄
+Cebola|chorar|🧅
+Coentro|ame ou odeie|🌿😝
+Azeite|fio|🫒
+Azeitona|caroço|🫒🍕
+Palmito|pote|🫙🌴
+Milho|espiga|🌽
+Milho verde na praia|manteiga|🌽🏖️
+Pamonha|carro passando|🌽🚗
+Curau|canela|🌽🥣
+Cuscuz|vapor|🌽🍳
+Polenta|frita|🟨🍽️
+Angu|Minas|🥣🟡
+Canjica|junho|🥣⚪
+Moqueca|dendê|🐟🍲
+Acarajé|quente ou frio?|🦐🌶️
+Vatapá|creme|🥣🦐
+Bobó de camarão|mandioca|🦐🥣
+Baião de dois|mistura|🍚🧀
+Carne de sol|Nordeste|🥩☀️
+Buchada|coragem|🐐🍲
+Sarapatel|miúdos|🍲🐷
+Tacacá|goma|🍲🌿
+Pato no tucupi|Pará|🦆🍲
+Maniçoba|sete dias|🌿🍲
+Pirão|peixe|🐟🥣
+Galinhada|panela só|🐔🍚
+Frango com quiabo|baba|🍗🌿
+Feijão-tropeiro|mineiro|🫘🥓
+Tutu|bem mineiro|🫘🥣
+Torresmo|crocante|🥓🍺
+Pequi|não morda|🟡🌵
+Arroz carreteiro|gaúcho|🍚🥩
+Barreado|Paraná|🍲🥩
+Virado à paulista|segunda-feira|🍽️🥚
+Pão francês|padaria|🥖
+Pão na chapa|manteiga|🍞🧈
+Pão de forma|torradeira|🍞
+Pão de alho|churrasco|🥖🧄
+Misto-quente|derrete|🥪🔥
+Sanduíche|fatia|🥪
+X-tudo|guardanapo|🍔🥓
+Esfiha|aberta|🥟
+Quibe|limão|🧆
+Pastel de feira|caldo de cana|🥟🍹
+Empada|desmancha|🥧
+Empanada|Argentina|🥟🇦🇷
+Risole|festa|🥟🎉
+Bolinha de queijo|queima a língua|🧀🔥
+Enroladinho de salsicha|cantina|🌭🥐
+Croissant|França|🥐
+Baguete|debaixo do braço|🥖🚲
+Rosquinha|buraco|🍩
+Pretzel|nó|🥨
+Bagel|furo|🥯
+Waffle|quadradinhos|🧇
+Torrada|cai virada|🍞🔥
+Manteiga|derrete|🧈
+Requeijão|copo|🥛🧀
+Goiabada com queijo|Romeu|🧀🍓
+Lasanha|camadas|🍝🧀
+Nhoque|dia 29|🥔🍝
+Espaguete|enrolar|🍝
+Miojo|três minutos|🍜
+Ravióli|recheio|🥟🍅
+Estrogonofe|batata palha|🍛🥔
+Escondidinho|embaixo|🥔🥩
+Panqueca de carne|enrolada|🥞🥩
+Torta de frango|fatia|🥧🍗
+Sopa|dia frio|🍲
+Canja|doente|🍲🐔
+Caldo verde|couve|🥬🍲
+Fondue|espetinho|🫕
+Paella|frutos do mar|🥘🦐
+Taco|crocante|🌮
+Burrito|enrolado|🌯
+Guacamole|verde|🥑🌶️
+Nachos|queijo|🧀🌶️
+Kebab|espeto girando|🥙
+Falafel|grão|🧆🌿
+Temaki|cone|🍣🌊
+Sashimi|cru|🐟🥢
+Hot roll|frito|🍤
+Yakisoba|macarrão|🍜🥢
+Lámen|tigela|🍜🥚
+Rolinho primavera|chinês|🥟🌸
+Biscoito da sorte|frase|🥠
+Hashi|difícil|🥢
+Curry|amarelo|🍛
+Tofu|sem gosto|⬜🌱
+Granola|aveia|🥣🌾
+Cereal|leite antes ou depois?|🥣🥛
+Iogurte|tampa|🥛🍓
+Marmita|micro-ondas|🍱
+Rodízio|barriga|🍕😋
+Self-service|balança|🍽️⚖️
+Buffet|repetir|🍽️🔁
+Delivery|portão|🛵🍕
+Conta do restaurante|dividir|🧾😬
+Gorjeta|dez por cento|💵🤵
+Garçom sumido|levantar a mão|🤵👻
+Couvert|cobrado|🥖🧈
+Cardápio|escolher|📖🍽️
+Receita|passo a passo|📖👩‍🍳
+Espetinho|esquina|🍢
+Amendoim|bar|🥜
+Castanha|Pará|🌰
+Pinhão|frio|🌲🌰
+Batata palha|cachorro-quente|🥔🌭
+Salgadinho|dedo laranja|🍟🧡
+Sobra de pizza|café da manhã|🍕🌅
+Comida de hospital|sem sal|🍽️🏥
+Comida de avião|escolhe uma|🍱✈️
+Comida queimada|fumaça|🍳🔥
+# fruits|Frutas e verduras|Fruit and veg|fruit-cherries
+Banana|casca|🍌
+Maçã|professora|🍎
+Pera|não espere|🍐
+Laranja|gomo|🍊
+Tangerina|cheiro na mão|🍊✋
+Uva|cacho|🍇
+Uva verde|Ano-Novo|🍇🎆
+Morango|chantilly|🍓
+Cereja|topo do bolo|🍒
+Amora|mancha|🫐🟣
+Mirtilo|azul|🫐
+Framboesa|delicada|🍓🟣
+Pêssego|pelinho|🍑
+Ameixa|prisão|🟣😬
+Manga|fiapo|🥭
+Manga com leite|mito|🥭🥛
+Mamão|manhã|🧡🥄
+Melão|presunto|🍈
+Kiwi|peludo|🥝
+Coco|água|🥥
+Maracujá|calmante|🟡😌
+Goiaba|bicho|🍈🐛
+Caju|castanha fora|🧡🌰
+Cajá|azedo|🟡😖
+Acerola|vitamina C|🍒🍊
+Jabuticaba|no tronco|🟣🌳
+Pitanga|quintal|🍒🌳
+Graviola|espinhos macios|🍈🥛
+Jaca|gigante|🍈😮
+Carambola|estrela|⭐🟡
+Romã|sementes|🔴✨
+Caqui|amarra a boca|🍅😖
+Figo|Natal|🟣🍃
+Lichia|casca|🔴⚪
+Pitaya|rosa|🐉🌸
+Cupuaçu|Amazônia|🤎🌳
+Guaraná|olhinhos|🔴👀
+Tamarindo|azedo|🤎😝
+Abacate|caroço grande|🥑
+Tomate|fruta ou não?|🍅
+Alface|folha|🥬
+Couve|picadinha|🥬🔪
+Rúcula|pizza|🌿🍕
+Espinafre|força|🥬💪
+Agrião|xarope|🌿🍯
+Repolho|roxo|🥬🟣
+Brócolis|arvorezinha|🥦
+Couve-flor|branca|🥦⚪
+Cenoura|coelho|🥕
+Beterraba|mancha tudo|🟣🔪
+Rabanete|vermelhinho|🔴🌿
+Batata|descascar|🥔
+Pepino|rodela no olho|🥒
+Picles|potinho|🥒🫙
+Abobrinha|besteira|🥒🌼
+Abóbora|outubro|🎃
+Chuchu|sem graça|🍐💧
+Berinjela|roxa|🍆
+Pimentão|três cores|🫑
+Quiabo|baba|🌿💧
+Jiló|amargo|🟢😖
+Vagem|fininha|🫛
+Ervilha|bolinha|🫛🟢
+Lentilha|virada do ano|🫘🎆
+Grão-de-bico|árabe|🫘🧆
+Gengibre|garganta|🫚
+Hortelã|refrescante|🌿🧊
+Manjericão|pizza|🌿🍅
+Salada de frutas|picada|🍓🍌
+Espantalho|plantação|🌾👒
+Horta|regar|🥕🌱
+Feira livre|promoção no fim|🍎🥬
+# sweets|Doces|Sweets|candy-outline
+Brigadeiro de panela|colher|🍫🥄
+Beijinho|cravo|🥥⚪
+Cajuzinho|amendoim|🥜🍬
+Bolo|fatia|🍰
+Bolo de chocolate|cobertura|🍫🎂
+Bolo de fubá|café|🌽🍰
+Bolo de rolo|Recife|🍥
+Bolo de pote|colher|🍰🫙
+Cuca|Sul|🍰🍇
+Pudim|furinhos|🍮
+Mousse de maracujá|azedinho|🍮🟡
+Pavê|piada|🍰😂
+Torta de limão|merengue|🥧🍋
+Torta holandesa|chocolate em volta|🥧🍪
+Cheesecake|frutas vermelhas|🍰🍓
+Tiramisù|café|🍰☕
+Petit gâteau|quente e frio|🍫🍨
+Brownie|quadrado|🍫🟫
+Cookie|gotas|🍪
+Biscoito ou bolacha|briga|🍪⚔️
+Biscoito recheado|abrir e raspar|🍪👅
+Bolacha de maisena|café com leite|🍪☕
+Alfajor|Argentina|🍪🍫
+Paçoca|esfarela|🥜🟫
+Pé de moleque|duro|🥜🍯
+Cocada|baiana|🥥🍬
+Quindim|amarelo brilhante|🍮🥥
+Doce de leite|colherada|🍯🥛
+Arroz-doce|canela|🍚🤎
+Goiabada|lata|🍓🟥
+Rapadura|dura e doce|🟫💪
+Maria-mole|treme|⬜🥥
+Suspiro|leve|☁️🍬
+Sonho|creme|🍩💭
+Churros|recheio|🥖🍫
+Bomba de chocolate|comprida|🍫🥖
+Bem-casado|lembrancinha|💒🍪
+Olho de sogra|ameixa|👁️🍬
+Bombom|caixa|🍫🎁
+Barra de chocolate|quadradinho|🍫
+Chocolate branco|é chocolate?|🍫⚪
+Chocolate amargo|setenta por cento|🍫😖
+Trufa|recheio|🍫✨
+Pirulito|palito|🍭
+Bala|papel|🍬
+Bala de goma|colorida|🍬🌈
+Chiclete|bola|🫧🍬
+Chiclete no cabelo|tesoura|💇🍬
+Marshmallow|fogueira|🍡🔥
+Jujuba|cores|🍬🔴
+Gelatina|treme|🟢🥄
+Picolé|palito premiado|🍦🥢
+Sorvete de casquinha|pinga|🍦
+Sundae|calda|🍨🍫
+Milk-shake|canudo|🥤🍓
+Raspadinha|língua azul|🍧
+Geladinho|saquinho|🧊🍬
+Chantilly|spray|🍦⚪
+Leite condensado|lata|🥛🍯
+Granulado|bolo|🍫✨
+Caramelo|gruda no dente|🍮🦷
+Geleia|pão|🍓🫙
+Creme de avelã|pote|🌰🍫
+Gummy de ursinho|cabeça primeiro|🧸🍬
+Fini de minhoca|azedinha|🪱🍬
+Bolo de casamento|andares|🎂💒
+Cupcake|forminha|🧁
+Macaron|colorido e caro|🧁🌈
+Sobremesa|espaço extra|🍰😋
+# drinks|Bebidas|Drinks|cup-water
+Água|torneira|💧
+Água com gás|borbulha|🫧💧
+Água de coco|canudo|🥥🥤
+Suco de laranja|caroço|🍊🧃
+Suco de uva|mancha|🍇🧃
+Suco de caixinha|canudinho|🧃
+Limonada|barraquinha|🍋🥤
+Refrigerante|gás|🥤
+Coca-Cola|gelo e limão|🥤🔴
+Guaraná em lata|brasileiro|🥤🟢
+Tubaína|retornável|🥤🟠
+Caldo de cana|pastel|🎋🥤
+Vitamina de banana|liquidificador|🍌🥛
+Leite|bigode|🥛
+Leite com chocolate|criança|🥛🍫
+Café com leite|padaria|☕🥛
+Cafezinho|visita|☕
+Café sem açúcar|careta|☕😖
+Cappuccino|espuma|☕☁️
+Expresso|curtinho|☕⚡
+Café gelado|copo plástico|🧋☕
+Chá|cinco horas|🍵
+Chá de camomila|dormir|🍵🌼
+Chá mate|praia no Rio|🥤🍃
+Chimarrão|roda|🧉
+Tereré|gelado|🧉🧊
+Chocolate quente|inverno|☕🍫
+Energético|asas|⚡🥤
+Isotônico|treino|🥤🏃
+Cerveja|gelada|🍺
+Cerveja quente|triste|🍺☹️
+Chope|colarinho|🍺☁️
+Caipirinha|limão|🍹🍋
+Cachaça|pinga|🥃🎋
+Vinho|taça|🍷
+Vinho branco|peixe|🥂🐟
+Vinho quente|quentão parente|🍷🔥
+Quentão|gengibre|☕🌽
+Champanhe|estoura|🍾
+Uísque|pedra de gelo|🥃
+Vodca|Rússia|🍸❄️
+Tequila|sal e limão|🥃🍋
+Gin tônica|taça grande|🍸🌿
+Mojito|hortelã|🍹🌿
+Piña colada|abacaxi|🍹🍍
+Margarita|borda de sal|🍸🧂
+Batida de coco|docinha|🥥🍹
+Saquê|quadradinho|🍶
+Licor|docinho|🥃🍬
+Drinque com guarda-chuvinha|férias|🍹🏖️
+Canudo|suga|🥤➰
+Gelo|tilinta|🧊🥃
+Saideira|nunca é a última|🍻👋
+Boteco|mesa de plástico|🍻🪑
+Garrafa|gargalo|🍾🟢
+Abridor|tampinha|🍺🔓
+Cooler|praia|🧊🍺
+Água da vizinha|mangueira|💧🏡
+Bubble tea|bolinhas|🧋
+Leite de amêndoas|vegano|🥛🌰

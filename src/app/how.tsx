@@ -25,6 +25,7 @@ export default function How() {
       </Ticket>
       <T>{t('howQuestion')}</T>
       <T>{t('howDraw')}</T>
+      <T>{t('howRoles')}</T>
       <T color={C.muted}>{t('howScore')}</T>
     </Screen>
   );

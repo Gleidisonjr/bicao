@@ -1,7 +1,7 @@
 import Icon from '@expo/vector-icons/MaterialCommunityIcons';
 import { Pressable, StyleSheet, View } from 'react-native';
-import { withCustom } from '@/data/categories';
-import { maxImpostors } from '@/game/engine';
+import { library } from '@/data/categories';
+import { maxImpostors, SPECIALS_FROM } from '@/game/engine';
 import type { Mode, Settings } from '@/game/types';
 import { useT } from '@/i18n';
 import { usePrefs } from '@/store/prefs';
@@ -20,9 +20,9 @@ export function SettingsForm({
   players: number;
   online?: boolean;
 }) {
-  const { t, l } = useT();
+  const { t, l, lang } = useT();
   const { words } = usePrefs();
-  const cats = withCustom(words).filter((c) => value.mode !== 'question' || c.questions.length);
+  const cats = library(words, lang).filter((c) => value.mode !== 'question' || c.questions.length);
   const set = (p: Partial<Settings>) => onChange({ ...value, ...p });
   const max = Math.max(1, Math.min(3, maxImpostors(players)));
   const all = cats.every((c) => value.categories.includes(c.id));
@@ -43,6 +43,13 @@ export function SettingsForm({
         title={t('categories')}
         right={<Link label={t(all ? 'none' : 'all')} onPress={() => set({ categories: all ? [] : cats.map((c) => c.id) })} />}
       >
+        {!question ? (
+          <T v="small">
+            {t('wordCount', {
+              n: cats.filter((c) => value.categories.includes(c.id)).reduce((n, c) => n + c.words.length, 0).toLocaleString(lang === 'en' ? 'en-US' : 'pt-BR'),
+            })}
+          </T>
+        ) : null}
         <View style={s.cats}>
           {cats.map((c) => {
             const on = value.categories.includes(c.id);
@@ -67,6 +74,15 @@ export function SettingsForm({
           })}
         </View>
       </Section>
+
+      {!question ? (
+        <Section title={t('roles')}>
+          <T v="small">{t('rolesFrom', { n: SPECIALS_FROM })}</T>
+          {(['guard', 'ally', 'vip'] as const).map((k) => (
+            <Toggle key={k} label={t(`role.${k}`)} sub={t(`roleSub.${k}`)} value={value[k]} onChange={(on) => set({ [k]: on })} />
+          ))}
+        </Section>
+      ) : null}
 
       <Section title={t('rules')}>
         {max > 1 ? (

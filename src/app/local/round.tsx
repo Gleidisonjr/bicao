@@ -1,4 +1,4 @@
-import { useKeepAwake } from 'expo-keep-awake';
+import { useAwake } from '@/ui/useAwake';
 import { Redirect, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { BackHandler, View } from 'react-native';
@@ -9,11 +9,12 @@ import { localGame, useLocalGame } from '@/store/local';
 import { Bird } from '@/ui/Bird';
 import { Canvas } from '@/ui/Canvas';
 import { Ask, Button, Screen, T } from '@/ui/kit';
-import { AnswerForm, Discuss, Guess, Pick, Result, RoleCard } from '@/ui/phases';
+import { AnswerForm, Discuss, Guess, Inspect, Pick, Result, RoleCard } from '@/ui/phases';
+import { DossierLink, useDossier } from '@/ui/Dossier';
 import { C, plume } from '@/ui/theme';
 
 export default function Round() {
-  useKeepAwake();
+  useAwake();
   const { t } = useT();
   const router = useRouter();
   const game = useLocalGame();
@@ -32,6 +33,7 @@ export default function Round() {
     });
     return () => sub.remove();
   });
+  useDossier(game ? publicView(game) : null, 'local');
   if (!game || game.phase === 'lobby') return <Redirect href="/local/setup" />;
 
   const view = publicView(game);
@@ -53,7 +55,14 @@ export default function Round() {
     footer = <Button label={t('iAm', { name: next.name })} onPress={() => setHolder(stage + next.id)} />;
   } else if (phase === 'reveal' && next) {
     title = next.name;
-    body = <RoleCard key={next.id} role={roleOf(game, next.id)!} players={game.players} onOpened={() => setOpened(stage + next.id)} />;
+    const role = roleOf(game, next.id)!;
+    const seen = opened === stage + next.id;
+    body = (
+      <>
+        <RoleCard key={next.id} role={role} players={game.players} onOpened={() => setOpened(stage + next.id)} />
+        {seen ? <Inspect role={role} players={seats} me={next.id} onPick={(target) => localGame.act({ type: 'inspect', by: next.id, target })} /> : null}
+      </>
+    );
     footer = (
       <Button
         label={t('seenPass')}
@@ -117,7 +126,12 @@ export default function Round() {
     body = <Guess state={view} onGuess={(index) => localGame.act({ type: 'guess', by: game.impostors[0], index })} />;
   } else if (phase === 'result') {
     title = t('score');
-    body = <Result state={view} />;
+    body = (
+      <>
+        <Result state={view} />
+        <DossierLink />
+      </>
+    );
     footer = (
       <>
         <Button label={t('again')} onPress={localGame.again} />

@@ -1,9 +1,8 @@
-import * as Clipboard from 'expo-clipboard';
-import { useKeepAwake } from 'expo-keep-awake';
+import { useAwake } from '@/ui/useAwake';
 import { Redirect, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { ActivityIndicator, BackHandler, Platform, Share, View } from 'react-native';
-import { withCustom } from '@/data/categories';
+import { ActivityIndicator, BackHandler, View } from 'react-native';
+import { library } from '@/data/categories';
 import { canStart, currentTurn, MAX_PLAYERS } from '@/game/engine';
 import type { GameState } from '@/game/types';
 import { useT } from '@/i18n';
@@ -11,16 +10,17 @@ import { session, useRoom } from '@/online/session';
 import { setPrefs, usePrefs } from '@/store/prefs';
 import { Canvas, Paper } from '@/ui/Canvas';
 import { Ask, Button, IconButton, PlayerRow, Screen, Section, T, Ticket } from '@/ui/kit';
-import { AnswerForm, ClueForm, Clues, Discuss, Guess, nameOf, Pick, Result, RoleCard } from '@/ui/phases';
+import { DossierLink, useDossier } from '@/ui/Dossier';
+import { AnswerForm, ClueForm, Clues, Discuss, Guess, Inspect, nameOf, Pick, Result, RoleCard } from '@/ui/phases';
+import { inviteUrl, Qr } from '@/ui/Qr';
+import { useRoomSounds } from '@/ui/useRoomSounds';
+import { shareText } from '@/ui/share';
 import { SettingsForm } from '@/ui/SettingsForm';
 import { C, F, plume } from '@/ui/theme';
 
-/** Endereço público da versão web, que vai no convite. */
-const SITE = 'https://gleidisonjr.github.io/bicao';
-
 export default function RoomScreen() {
-  useKeepAwake();
-  const { t, l } = useT();
+  useAwake();
+  const { t, l, lang } = useT();
   const router = useRouter();
   const room = useRoom();
   const { words } = usePrefs();
@@ -41,6 +41,8 @@ export default function RoomScreen() {
     });
     return () => sub.remove();
   });
+  useDossier(room?.state ?? null, room?.code ?? '');
+  useRoomSounds(room);
   if (!room) return <Redirect href="/online" />;
   const { state, me, isHost, role, code } = room;
 
@@ -71,11 +73,8 @@ export default function RoomScreen() {
   const move = session.get()!.move.bind(session.get());
 
   const share = async () => {
-    const message = `${t('shareText', { code })} ${SITE}/?sala=${code}`;
-    if (Platform.OS !== 'web') return void Share.share({ message }).catch(() => {});
-    if (typeof navigator !== 'undefined' && 'share' in navigator && /Mobi/.test(navigator.userAgent))
-      return void navigator.share({ text: message }).catch(() => {});
-    await Clipboard.setStringAsync(message);
+    const message = `${t('shareText', { code })} ${inviteUrl(code)}`;
+    if (!(await shareText(message))) return;
     setCopied(true);
     setTimeout(() => setCopied(false), 1800);
   };
@@ -87,7 +86,7 @@ export default function RoomScreen() {
 
   if (phase === 'lobby') {
     title = t('online');
-    const ok = canStart(state as unknown as GameState, withCustom(words));
+    const ok = canStart(state as unknown as GameState, library(words, lang));
     body = (
       <>
         <Ticket top={<T v="small" color={C.inkSoft}>{t('roomCode')}</T>}>
@@ -100,16 +99,20 @@ export default function RoomScreen() {
           >
             {code}
           </T>
+          <Qr code={code} size={150} />
+          <T v="small" center color={C.inkSoft}>
+            {t('scan')}
+          </T>
           <Button icon="share-variant" label={t(copied ? 'copied' : 'share')} onPress={share} />
         </Ticket>
         <Section title={`${t('players')} ${online.length}/${MAX_PLAYERS}`}>
           <View>
-            {state.players.map((p, i) => (
+            {state.players.map((p) => (
               <PlayerRow
                 key={p.id}
                 player={p}
                 dim={!p.online}
-                note={[p.id === me && t('you'), i === 0 && t('host'), !p.online && t('away'), p.score > 0 && `${p.score}`]
+                note={[p.id === me && t('you'), p.id === room.hostId && t('host'), !p.online && t('away'), p.score > 0 && `${p.score}`]
                   .filter(Boolean)
                   .join(', ')}
                 right={host && p.id !== me ? <IconButton icon="close" label={t('remove', { name: p.name })} onPress={() => host.kick(p.id)} /> : null}
@@ -148,7 +151,12 @@ export default function RoomScreen() {
     );
   } else if (phase === 'result') {
     title = t('score');
-    body = <Result state={state} />;
+    body = (
+      <>
+        <Result state={state} />
+        <DossierLink />
+      </>
+    );
     footer = host ? (
       <>
         <Button label={t('again')} onPress={host.start} />
@@ -164,7 +172,14 @@ export default function RoomScreen() {
     footer = push;
   } else if (phase === 'reveal') {
     const ready = state.ready.includes(me);
-    body = role ? <RoleCard key={state.round} role={role} players={state.players} onOpened={() => setOpened(state.round)} /> : <ActivityIndicator color={C.beak} />;
+    body = role ? (
+      <>
+        <RoleCard key={state.round} role={role} players={state.players} onOpened={() => setOpened(state.round)} />
+        {opened === state.round ? <Inspect role={role} players={seated} me={me} onPick={(target) => move({ type: 'inspect', target })} /> : null}
+      </>
+    ) : (
+      <ActivityIndicator color={C.beak} />
+    );
     footer = ready ? (
       <>
         <T center color={C.muted}>

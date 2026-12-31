@@ -1,11 +1,15 @@
 export type Lang = 'pt' | 'en';
 /** Texto nos dois idiomas: cada aparelho mostra o seu, mesmo na mesma sala. */
 export type L = { pt: string; en: string };
+/** Texto com ilustrações (índices de src/data/art.ts). */
+export type Pic = L & { art?: number[] };
 
 export type Mode = 'word' | 'question' | 'draw';
 export type QuestionKind = 'text' | 'score' | 'emoji';
 
-export type Word = { id: string; word: L; hint: L };
+export type Word = { id: string; word: Pic; hint: L; ptOnly?: boolean };
+/** Papéis de festa: sempre entre os convidados. */
+export type Special = 'guard' | 'ally' | 'vip';
 export type QuestionPair = { id: string; kind: QuestionKind; real: L; fake: L };
 export type Category = {
   id: string;
@@ -25,6 +29,12 @@ export type Settings = {
   showCategory: boolean;
   /** Com 2+ bicões, eles sabem quem são os parceiros. */
   partners: boolean;
+  /** Segurança: investiga uma pessoa ao abrir o convite. */
+  guard: boolean;
+  /** Cúmplice: sabe a palavra, sabe quem é o bicão e torce por ele. */
+  ally: boolean;
+  /** Penetra VIP: recebe uma palavra parecida, sem ser avisado. */
+  vip: boolean;
   /** Tempo de conversa em segundos; 0 = sem limite. */
   timer: number;
   /** Voltas de pistas ou de desenho. */
@@ -41,7 +51,9 @@ export type Player = { id: string; name: string; color: number; score: number; o
 export type Stroke = { by: string; color: string; width: number; pts: number[] };
 export type Secret = {
   category: L;
-  word?: L;
+  word?: Pic;
+  /** Palavra do Penetra VIP. */
+  decoy?: Pic;
   hint?: L;
   kind?: QuestionKind;
   real?: L;
@@ -64,13 +76,15 @@ export type GameState = {
   turn: number;
   secret: Secret | null;
   impostors: string[];
+  specials: Partial<Record<Special, string>>;
+  inspected: { target: string; impostor: boolean } | null;
   ready: string[];
   answers: Record<string, string>;
   clues: { by: string; text: string }[];
   strokes: Stroke[];
   votes: Record<string, string>;
   accused: string[];
-  options: L[];
+  options: Pic[];
   guess: number | null;
   outcome: Outcome | null;
   endsAt: number | null;
@@ -82,7 +96,12 @@ export type GameState = {
 export type Role = {
   round: number;
   impostor: boolean;
-  word?: L;
+  /** Só o Segurança e o Cúmplice sabem o próprio papel. */
+  special?: 'guard' | 'ally';
+  inspected?: { target: string; impostor: boolean };
+  /** Para o Cúmplice: quem são os bicões. */
+  bosses?: string[];
+  word?: Pic;
   hint?: L;
   category?: L;
   question?: L;
@@ -91,7 +110,7 @@ export type Role = {
 };
 
 /** O que todos na sala podem ver. */
-export type PublicState = Omit<GameState, 'secret' | 'impostors' | 'votes' | 'used' | 'answers'> & {
+export type PublicState = Omit<GameState, 'secret' | 'impostors' | 'votes' | 'used' | 'answers' | 'inspected'> & {
   secret: Secret | null;
   impostors: string[];
   votes: Record<string, string>;
@@ -102,6 +121,7 @@ export type PublicState = Omit<GameState, 'secret' | 'impostors' | 'votes' | 'us
 
 export type Action =
   | { type: 'ready'; by: string }
+  | { type: 'inspect'; by: string; target: string }
   | { type: 'answer'; by: string; text: string }
   | { type: 'clue'; by: string; text: string }
   | { type: 'stroke'; by: string; stroke: Omit<Stroke, 'by'> }

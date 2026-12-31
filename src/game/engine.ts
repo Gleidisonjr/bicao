@@ -1,4 +1,4 @@
-import type { Action, Category, GameState, L, Phase, Player, PublicState, Role, Secret, Settings } from './types';
+import type { Action, Category, GameState, Phase, Pic, Player, PublicState, Role, Secret, Settings, Special } from './types';
 
 export type Ctx = { now: number; rng: () => number };
 export const COLORS = 12;
@@ -6,6 +6,8 @@ export const MIN_PLAYERS = 3;
 export const MAX_PLAYERS = 12;
 export const MAX_TEXT = 80;
 const OPTIONS = 6;
+/** Com menos gente, papéis extras deixam a rodada confusa. */
+export const SPECIALS_FROM = 5;
 
 export const defaultSettings: Settings = {
   mode: 'word',
@@ -14,6 +16,9 @@ export const defaultSettings: Settings = {
   hint: true,
   showCategory: true,
   partners: true,
+  guard: false,
+  ally: false,
+  vip: false,
   timer: 180,
   rounds: 1,
   secretVote: true,
@@ -41,13 +46,15 @@ function emptyRound() {
     turn: 0,
     secret: null as Secret | null,
     impostors: [] as string[],
+    specials: {} as GameState['specials'],
+    inspected: null as GameState['inspected'],
     ready: [] as string[],
     answers: {} as Record<string, string>,
     clues: [] as GameState['clues'],
     strokes: [] as GameState['strokes'],
     votes: {} as Record<string, string>,
     accused: [] as string[],
-    options: [] as L[],
+    options: [] as Pic[],
     guess: null as number | null,
     outcome: null as GameState['outcome'],
     endsAt: null as number | null,
@@ -86,13 +93,19 @@ export function startRound(s: GameState, categories: Category[], ctx: Ctx): Game
   const impostors = shuffle(order, ctx.rng).slice(0, count);
 
   let secret: Secret;
-  let options: L[] = [];
+  let options: Pic[] = [];
+  const specials = question ? {} : castSpecials(s.settings, order, impostors, ctx);
   if (question) {
     const q = cat.questions.find((x) => x.id === pick.id)!;
     secret = { category: cat.name, kind: q.kind, real: q.real, fake: q.fake };
   } else {
     const w = cat.words.find((x) => x.id === pick.id)!;
     secret = { category: cat.name, word: w.word, hint: w.hint };
+    if (specials.vip) {
+      const near = neighbor(cat, w.id, ctx);
+      if (near) secret.decoy = near;
+      else delete specials.vip;
+    }
     const others = shuffle(cat.words.filter((x) => x.id !== w.id), ctx.rng).slice(0, OPTIONS - 1);
     options = shuffle([w, ...others], ctx.rng).map((x) => x.word);
   }
@@ -105,8 +118,26 @@ export function startRound(s: GameState, categories: Category[], ctx: Ctx): Game
     order,
     secret,
     impostors,
+    specials,
     options,
   };
+}
+
+function castSpecials(set: Settings, order: string[], impostors: string[], ctx: Ctx): GameState['specials'] {
+  const out: GameState['specials'] = {};
+  if (order.length < SPECIALS_FROM) return out;
+  const guests = shuffle(order.filter((id) => !impostors.includes(id)), ctx.rng);
+  const wanted = shuffle((['guard', 'ally', 'vip'] as Special[]).filter((k) => set[k]), ctx.rng);
+  // Sobram ao menos dois convidados comuns.
+  for (const k of wanted) if (guests.length > 2) out[k] = guests.pop();
+  return out;
+}
+
+/** As listas são escritas em ordem de assunto: a vizinha costuma ser parecida. */
+function neighbor(cat: Category, id: string, ctx: Ctx): Pic | null {
+  const at = cat.words.findIndex((w) => w.id === id);
+  const near = cat.words.filter((w, i) => i !== at && Math.abs(i - at) <= 3);
+  return near.length ? near[Math.floor(ctx.rng() * near.length)].word : null;
 }
 
 export const toLobby = (s: GameState): GameState => ({ ...s, ...emptyRound(), phase: 'lobby' });
@@ -160,6 +191,8 @@ function finish(s: GameState, reason: 'caught' | 'escaped' | 'guessed'): GameSta
     const imp = s.impostors.includes(id);
     let d = 0;
     if (imp) d = reason === 'escaped' ? 3 : reason === 'guessed' ? 2 : 0;
+    else if (id === s.specials.ally) d = winner === 'impostors' ? 2 : 0;
+    else if (id === s.specials.vip) d = s.accused.includes(id) ? 0 : 2;
     else {
       if (winner === 'guests') d += 2;
       if (s.impostors.includes(s.votes[id])) d += 1;
@@ -194,6 +227,9 @@ export function reduce(s: GameState, a: Action, ctx: Ctx): GameState {
     case 'ready':
       if (s.phase !== 'reveal' || s.ready.includes(a.by)) return s;
       return settle({ ...s, ready: [...s.ready, a.by] }, ctx);
+    case 'inspect':
+      if (s.phase !== 'reveal' || s.specials.guard !== a.by || s.inspected || a.target === a.by || !s.order.includes(a.target)) return s;
+      return { ...s, inspected: { target: a.target, impostor: s.impostors.includes(a.target) } };
     case 'answer': {
       const text = clean(a.text);
       if (s.phase !== 'answer' || !text) return s;
@@ -252,7 +288,12 @@ export function roleOf(s: GameState, id: string): Role | null {
   // No modo pergunta ninguém é avisado: descobrir que a sua era outra faz parte do jogo.
   if (settings.mode === 'question')
     return { round, impostor: false, question: impostor ? secret.fake : secret.real, kind: secret.kind };
-  if (!impostor) return { round, impostor, word: secret.word, category: secret.category };
+  if (!impostor) {
+    const role: Role = { round, impostor, word: id === s.specials.vip ? secret.decoy : secret.word, category: secret.category };
+    if (id === s.specials.guard) return { ...role, special: 'guard', inspected: s.inspected ?? undefined };
+    if (id === s.specials.ally) return { ...role, special: 'ally', bosses: s.impostors };
+    return role;
+  }
   return {
     round,
     impostor,
@@ -263,7 +304,7 @@ export function roleOf(s: GameState, id: string): Role | null {
 }
 
 export function publicView(s: GameState): PublicState {
-  const { used: _used, secret, impostors, votes, answers, options, ...rest } = s;
+  const { used: _used, inspected: _inspected, secret, impostors, specials, votes, answers, options, ...rest } = s;
   const over = s.phase === 'result';
   const answersOpen = s.phase !== 'answer';
   let shown: Secret | null = null;
@@ -274,6 +315,7 @@ export function publicView(s: GameState): PublicState {
     ...rest,
     secret: shown,
     impostors: over || s.phase === 'guess' ? impostors : [],
+    specials: over ? specials : {},
     votes: over || s.phase === 'guess' ? votes : {},
     voted: Object.keys(votes),
     answered: Object.keys(answers),

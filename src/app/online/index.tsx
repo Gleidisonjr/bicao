@@ -75,7 +75,7 @@ export default function Online() {
           label={t('resume', { code: hosting.code })}
           onPress={() => {
             session.resume();
-            router.replace('/online/room');
+            router.replace(hosting.tv ? '/tv' : '/online/room');
           }}
         />
       ) : null}
@@ -88,6 +88,12 @@ export default function Online() {
         <Button kind={invited || hosting ? 'soft' : 'main'} label={t('create')} onPress={create} />
       )}
       {invited ? null : enter}
+      {invited ? null : (
+        <Section title={t('tv')}>
+          <T v="small">{t('tvIntro')}</T>
+          <Button kind="soft" icon="television" label={t('tv')} onPress={() => router.push('/tv')} />
+        </Section>
+      )}
       <T v="small">{t('privacy')}</T>
     </Screen>
   );

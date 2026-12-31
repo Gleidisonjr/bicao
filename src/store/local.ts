@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import { withCustom } from '@/data/categories';
+import { library } from '@/data/categories';
 import { newGame, reduce, startRound, toLobby } from '@/game/engine';
 import type { Action, GameState } from '@/game/types';
 import { getPrefs } from './prefs';
@@ -24,13 +24,13 @@ export const localGame = {
     set(
       startRound(
         { ...newGame({ ...p.local, typedClues: false }, players), used: before?.used ?? [], round: before?.round ?? 0 },
-        withCustom(p.words),
+        library(p.words, p.lang ?? 'pt'),
         ctx(),
       ),
     );
   },
   again() {
-    if (game) set(startRound(toLobby(game), withCustom(getPrefs().words), ctx()));
+    if (game) set(startRound(toLobby(game), library(getPrefs().words, getPrefs().lang ?? 'pt'), ctx()));
   },
   act(a: Action) {
     if (game) set(reduce(game, a, ctx()));

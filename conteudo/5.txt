@@ -1,0 +1,405 @@
+# professions|Profissões|Jobs|account-hard-hat-outline
+Policial|algema|👮
+Delegado|depoimento|👮🗂️
+Enfermeiro|agulha|🧑‍⚕️💉
+Veterinário|focinho|🧑‍⚕️🐶
+Cirurgião|mão firme|🧑‍⚕️🔪
+Psicólogo|divã|🛋️🧠
+Farmacêutico|balcão|💊🧑‍⚕️
+Fisioterapeuta|estica|🧑‍⚕️🦵
+Nutricionista|prato colorido|🥗📋
+Personal trainer|mais uma!|🏋️📋
+Advogado|objeção|⚖️👔
+Juíza|martelo|👩‍⚖️
+Contador|imposto|🧮📊
+Economista|gráfico|📈🤔
+Analista de dados|gráfico|📊💻
+Programador|café|🧑‍💻☕
+Designer|mais um ajuste|🎨💻
+Engenheiro|capacete|👷📐
+Arquiteta|maquete|📐🏠
+Eletricista|choque|⚡👷
+Encanador|vazamento|🔧💧
+Marceneiro|serragem|🪚🪑
+Pintor de parede|respingo|🖌️👷
+Mecânico|graxa|🧑‍🔧
+Borracheiro|calendário|🛞🔧
+Frentista|completa?|⛽👋
+Taxista|conversa|🚕👨
+Caminhoneiro|estrada|🚚🧔
+Motorista de ônibus|catraca|🚌🧑
+Cobrador|troco|🚌🪙
+Piloto de avião|cabine|🧑‍✈️
+Marinheiro|nó|⚓🚢
+Pescador|história|🎣🧓
+Agricultor|chuva boa|🧑‍🌾
+Vaqueiro|laço|🤠🐂
+Jardineiro|tesoura|🌻✂️
+Florista|buquê|💐👩
+Açougueiro|avental|🥩🔪
+Padeiro|madrugada|🥖👨‍🍳
+Confeiteira|glacê|🎂👩‍🍳
+Cozinheiro|fogo alto|🧑‍🍳
+Barista|espuma|☕🧑
+Barman|coquetel|🍸🤵
+Pizzaiolo|girar a massa|🍕👨‍🍳
+Feirante|grito|🍅📢
+Camelô|rapa|🕶️🧳
+Vendedor|posso ajudar?|🏷️😊
+Vendedor de consórcio|telefone|📞💼
+Caixa de supermercado|bipe|🛒🧑‍💼
+Recepcionista|sorriso|💁📞
+Secretária|agenda|🗓️👩‍💼
+Carteiro|cachorro|📬🐕
+Entregador|interfone|📦🛵
+Gari|vassoura|🧹🦺
+Vigilante|madrugada|🔦👮
+Segurança de balada|lista|🕶️💪
+Salva-vidas|apito|🛟🏖️
+Coveiro|pá|⚰️⛏️
+Padre|sermão|⛪🙏
+Costureira|fita métrica|🧵👩
+Alfaiate|terno|🪡🤵
+Sapateiro|sola|👞🔨
+Cabeleireiro|só as pontinhas|💇✂️
+Manicure|esmalte|💅👩
+Maquiadora|pincel|💄🖌️
+Tatuador|agulha|🖋️💪
+Modelo|passarela|💃📸
+Fotógrafo|olha aqui|📸🧑
+Jornalista|microfone|🎤📰
+Apresentador de TV|auditório|📺🎤
+Garota do tempo|mapa|🌦️👩‍💼
+Ator|texto|🎭🧑
+Dublê|queda|🤸💥
+Diretor de cinema|corta!|🎬📢
+Cantora|agudo|🧑‍🎤
+Bailarina|ponta do pé|🩰💃
+Pintor de quadros|cavalete|🧑‍🎨🖼️
+Escultor|barro|🗿🔨
+Escritora|página em branco|✍️📖
+Tradutor|duas línguas|🔤🌍
+Bibliotecária|shhh|📚🤫
+Cientista|jaleco|🧑‍🔬
+Astrônomo|telescópio|🔭
+Arqueólogo|escova|🏺🖌️
+Geólogo|martelinho|🪨🔨
+Biólogo marinho|mergulho|🐠🔬
+Mágico|coelho|🎩🐇
+Palhaço|nariz|🤡
+Trapezista|rede|🎪🤸
+Vidente|bola de cristal|🔮
+DJ de casamento|pedido|🎧💒
+Árbitro de vídeo|telinha|📺⚽
+Gandula|bola|⚽🏃
+Narrador esportivo|gooool|🎙️⚽
+Comentarista|eu avisei|🎙️🤓
+Técnico de futebol|prancheta|📋⚽
+Empresário|celular no ouvido|💼📱
+Milionário|iate|🤑🛥️
+Presidente|faixa|🏛️👔
+Vereador|santinho|🗳️👔
+Espião|chapéu|🕵️
+Agente secreto|disfarce|🕵️💼
+Babá|dormir cedo|👶👩
+Dono de casa|avental|🏠👨‍🍳
+Aposentado|dominó|👴🎲
+Freelancer|pago quando?|💻🛋️
+Mestre de obras|plantas|👷📜
+Leiloeiro|dou-lhe uma|🔨💰
+Corretor de imóveis|bem localizado|🏠🔑
+Testador de colchão|sonho de emprego|🛏️✅
+# soccer|Futebol|Soccer|soccer-field
+Bola|redonda|⚽
+Gol|grito|🥅⚽
+Golaço|ângulo|⚽🤩
+Gol contra|vergonha|🥅😱
+Goleiro|luvas|🧤🥅
+Zagueiro|chutão|🛡️⚽
+Lateral|corre pela beirada|🏃⚽
+Atacante|chuta|🎯⚽
+Camisa dez|craque|👕🔟
+Reserva|banco|🪑⚽
+Falta no futebol|barreira|⚽🧱
+Barreira|mãos à frente|🧍🧍‍♂️
+Escanteio|bandeirinha|🚩⚽
+Impedimento|linha|🚩📏
+Bandeirinha|levanta|🚩🏃
+Cartão amarelo|aviso|🟨
+Cartão vermelho|chuveiro|🟥
+VAR|calma|📺🖐️
+Prorrogação|trinta|⏱️⚽
+Disputa de pênaltis|abraçados|🥅😰
+Cavadinha|ousadia|⚽🥄
+Bicicleta no futebol|de costas|⚽🤸
+Drible|ginga|⚽💃
+Caneta|entre as pernas|⚽🦵
+Chapéu no futebol|por cima|⚽🎩
+Carrinho no futebol|desliza|🏃🟩
+Firula|exibido|⚽✨
+Cabeçada|testa|🤕⚽
+Trave|quase|🥅😫
+Gramado|verde|🟩⚽
+Chuteira|trava|👟⚽
+Caneleira|proteção|🦵🛡️
+Camisa da seleção|amarela|👕🇧🇷
+Hexa|falta|⭐🏆
+Copa do Mundo|quatro anos|🏆🌍
+Taça|levantar|🏆
+Sete a um|dói|7️⃣1️⃣
+Pelada|coletes|⚽👕
+Par ou ímpar|escolher time|✌️✊
+Dono da bola|manda|⚽👑
+Último a ser escolhido|triste|⚽😔
+Torcida organizada|bandeirão|🚩📣
+Ola|onda|🙌🌊
+Sinalizador|fumaça|🎆🏟️
+Hino do clube|de cor|🎶🏟️
+Clássico|rivalidade|⚔️⚽
+Rebaixamento|segunda|📉😭
+Virada|últimos minutos|🔄⚽
+Zebra no futebol|surpresa|🦓⚽
+Bolão|palpite|📝💰
+Radinho de pilha|ouvido|📻👂
+Mesa-redonda|discussão|🗣️⚽
+Futebol de botão|palheta|🔘⚽
+Pebolim|barra|🕹️⚽
+Futsal|quadra|⚽👟
+Futevôlei|areia|⚽🏖️
+Altinha|não deixa cair|⚽🦶
+Gol no fim|abraço em estranho|⏱️🥅
+Garrincha|pernas tortas|⚽🦵
+Zico|galinho|⚽🔴
+Ronaldo Fenômeno|corte Cascão|⚽💇
+Ronaldinho Gaúcho|sorriso|⚽😁
+Romário|baixinho|⚽🤏
+Taffarel|vai que é tua|🧤🥅
+Zagallo|treze|1️⃣3️⃣
+Galvão Bueno|haja coração|🎙️❤️
+Flamengo|rubro-negro|🔴⚫
+Corinthians|bando|⚪⚫
+Palmeiras|verde|🟢🐷
+Vasco|cruz|⚓⚪
+Santos FC|peixe|🐟⚪
+Grêmio|tricolor do Sul|🔵⚫
+Internacional|colorado|🔴⚪
+Cruzeiro|estrelas|🔵⭐
+Atlético Mineiro|galo|🐓⚫
+Fluminense|pó de arroz|🟢🔴
+Botafogo|estrela solitária|⭐⚫
+Bahia|super-homem|🔵🔴
+# tv|Novelas e TV|TV and soaps|television-classic
+Novela das nove|depois do jornal|📺🌙
+Vilã de novela|risada|😈📺
+Mocinha|sofre|😢👰
+Gêmea má|troca|👯😈
+Quem matou?|último capítulo|🔪❓
+Casamento no último capítulo|todos felizes|💒📺
+Avenida Brasil|lixão|🛣️📺
+O Clone|Marrocos|👯🐫
+Vale Tudo|maionese|💰📺
+Pantanal, a novela|vira onça|🐆🌾
+Roque Santeiro|viúva|⛪📺
+A Escrava Isaura|clássico|⛓️👗
+Carrossel|professora|🎠🏫
+Chiquititas|orfanato|👧🏠
+Rebelde|gravata|👔🎸
+Maria do Bairro|marginal!|👩🏘️
+Usurpadora|mexicana|👯💄
+Malhação|colégio|🏫📺
+Chaves|barril|🛢️🧢
+Chapolin|marreta|🔨🦗
+A Grande Família|sofá|👨‍👩‍👧‍👦🍲
+Sai de Baixo|apartamento|🏢😂
+Tapas e Beijos|noivas|👰😂
+Os Normais|casal|💑😂
+Castelo Rá-Tim-Bum|Nino|🏰🦉
+Sítio do Picapau Amarelo|boneca de pano|🏡🌽
+Turma da Mônica|coelhinho|🐰👧
+Cascão|água não|🌧️🏃
+Magali|melancia|🍉👧
+Cebolinha|plano infalível|🧅📜
+Menino Maluquinho|panela|🍲👦
+Galinha Pintadinha|azul|🐔🔵
+Big Brother|paredão|👁️🏠
+Paredão|terça|🧱😰
+Prova do líder|resistência|👑⏳
+Casa de Vidro|exposto|🏠🪟
+A Fazenda|roça|🐄🏠
+MasterChef|tempo!|👩‍🍳⏲️
+The Voice|cadeira vira|🎤🪑
+Domingão|plateia|📺👏
+Show do Milhão|cartas|💰❓
+Topa tudo por dinheiro|aviãozinho|💸✈️
+Porta da Esperança|abre|🚪🎁
+Banheira do Gugu|sabonete|🛁🧼
+Videocassetada|tombo|📹🤕
+Pegadinha|câmera escondida|📹🤡
+Plantão da Globo|musiquinha|🚨📺
+Jornal Nacional|boa noite|📺🗞️
+Globo Repórter|onde vivem?|🌿📺
+Globo Rural|domingo cedo|🐄🌅
+Telejornal policial|helicóptero|🚁📺
+Programa de culinária|papagaio|🦜👩‍🍳
+Horário político|desligar|🗳️📺
+Propaganda|banheiro|📺🛍️
+Reality show|câmeras|📹🏠
+Série|temporada|📺🍿
+Friends|cafeteria|☕🛋️
+Stranger Things|mundo invertido|🚲👹
+Game of Thrones|trono|🐉⚔️
+Round 6|batatinha frita|🟥🟢
+La Casa de Papel|máscara|🎭💶
+Os Simpsons|amarelos|🍩👨‍👩‍👧
+Bob Esponja|calça quadrada|🧽🍍
+Scooby-Doo|biscoito|🐕👻
+Tom e Jerry|perseguição|🐱🐭
+Pica-Pau|risada|🐦🪵
+Pernalonga|que é que há?|🐰🥕
+Dragon Ball|esferas|🐉🟠
+Naruto|corrida|🍥🥷
+Pokébola|escolho você|🔴⚪
+Cavaleiros do Zodíaco|signo|♈⚔️
+Power Rangers|cores|🔴🟡
+Peppa Pig|poça de lama|🐷🌧️
+Controle da TV|onde está?|📺🔍
+# heroes|Heróis e personagens|Heroes|shield-star-outline
+Super-Homem|capa|🦸🔴
+Mulher-Maravilha|laço|👸⚔️
+Homem de Ferro|armadura|🤖🔴
+Hulk|raiva|💚💪
+Thor|trovão|🔨⚡
+Capitão América|escudo|🛡️⭐
+Flash|rápido|⚡🏃
+Aquaman|peixes|🔱🐟
+Coringa|sorriso|🃏😈
+Wolverine|garras|🐺🔪
+Homem-Formiga|encolhe|🐜🦸
+Hércules|força|💪🏛️
+Robin Hood|floresta|🏹🌳
+Zorro|marca|🤺🎭
+Tarzan|cipó|🌿🙊
+King Kong|prédio|🦍🏙️
+Godzilla|cidade|🦖🏙️
+Sherlock Holmes|elementar|🔍🎩
+James Bond|martíni|🍸🔫
+Jack Sparrow|navio|🏴‍☠️🧭
+Darth Vader|respiração|⚫⚔️
+Yoda|fala trocado|🟢👂
+Gandalf|cajado|🧙🌋
+Dom Quixote|moinho|🐴🌬️
+Romeu e Julieta|varanda|💑☠️
+Zé Carioca|papagaio|🦜🎩
+Mascote|dentro da fantasia|🧸🕺
+Popeye|espinafre|🥬💪
+Smurf|azul|🔵🍄
+Minions|banana|🟡🍌
+Buzz Lightyear|infinito|🚀🧑‍🚀
+Kung Fu Panda|macarrão|🐼🥋
+Rei Arthur|espada na pedra|⚔️🪨
+Alice|toca do coelho|🐇🕳️
+Chapeleiro Maluco|chá|🎩🫖
+Mogli|selva|👦🐻
+Mulan|guerreira|👩⚔️
+Moana|mar|🌊⛵
+# fantasy|Fantasia e terror|Fantasy|ghost-outline
+Fantasma|lençol|👻
+Vampiro|alho|🧛
+Drácula|castelo|🧛🏰
+Lobisomem|lua|🐺🌕
+Zumbi|miolos|🧟
+Múmia|faixas|🧟🏺
+Frankenstein|raio|🧟⚡
+Bruxa|caldeirão|🧙‍♀️
+Vassoura voadora|decolar|🧹🌙
+Caldeirão|poção|🍲🧙
+Mago|barba|🧙
+Varinha mágica|abracadabra|🪄
+Poção do amor|gotinhas|🧪❤️
+Bola de cristal|futuro|🔮
+Tarô|cartas|🃏🔮
+Horóscopo|signo|♈🔮
+Dragão|fogo|🐉
+Fada|asas|🧚
+Sereia|canto|🧜‍♀️
+Gnomo|jardim|🧙🍄
+Troll|ponte|🧌
+Ogro|pântano|👹🌿
+Gigante|passos|🦶🌳
+Anão|picareta|⛏️🧔
+Ciclope|um só|👁️👹
+Medusa|não olhe|🐍👩
+Fênix|cinzas|🔥🐦
+Pégaso|asas|🐴🪽
+Anjo|auréola|👼
+Anjo da guarda|ombro|👼🛡️
+Diabo|garfo|😈
+Cupido|flecha|💘
+Monstro do lago|foto borrada|🦕🌊
+Pé-grande|pegada|🦶🌲
+Alienígena|verde|👽
+Abdução|vaca|🛸🐄
+Casa mal-assombrada|rangido|🏚️👻
+Cemitério à noite|coragem|🪦🌙
+Caixão|tampa|⚰️
+Boneca assassina|olhar|🪆🔪
+Palhaço assassino|bueiro|🤡🎈
+Motosserra no terror|corre|🪚😱
+Porão escuro|não desce|🌑🪜
+Sexta-feira treze|azar|📅🐈‍⬛
+Gato preto|passar na frente|🐈‍⬛
+Espelho quebrado|sete anos|🪞💔
+Halloween|doces|🎃🍬
+Exorcismo|cabeça gira|✝️😈
+Tabuleiro espírita|copo|👻🔤
+Lâmpada mágica|esfregar|🧞🪔
+Tapete voador|sem trânsito|🧞☁️
+Tesouro|baú|🪙🗺️
+Mapa do tesouro|X|🗺️❌
+Pirata|papagaio|🏴‍☠️🦜
+Perna de pau|toc toc|🏴‍☠️🦵
+Labirinto|saída|🌽❓
+Máquina do tempo|ano|⏰🚀
+Invisibilidade|ninguém vê|🫥
+Teletransporte|já cheguei|✨🧍
+Super força|carro|💪🚗
+Ler mentes|número|🧠👂
+Fim do mundo|lista|🌍💥
+Meteoro|dinossauro|☄️🦕
+Apocalipse zumbi|supermercado|🧟🏙️
+# folklore|Folclore e lendas|Folklore|book-open-page-variant-outline
+Saci-Pererê|uma perna|🌪️🔴
+Curupira|pés virados|🦶🔥
+Iara|canto|🧜‍♀️🌿
+Mula sem cabeça|fogo|🐴🔥
+Boitatá|cobra de fogo|🐍🔥
+Cuca|jacaré|🐊👱‍♀️
+Boto encantado|festa|🐬🕺
+Lobisomem do sítio|sétimo filho|🐺🏡
+Caipora|bicho da mata|🐗🌳
+Negrinho do Pastoreio|vela|🕯️🐎
+Loira do banheiro|três vezes|👱‍♀️🚽
+Homem do saco|criança que não obedece|👴👜
+Chupa-cabra|sangue|🐐🧛
+ET de Varginha|Minas|👽⛰️
+Corpo-seco|nem a terra quis|💀🌾
+Bicho-papão do telhado|dorme|👹🏠
+Vitória-régia, a lenda|lua|🪷🌕
+Lenda do guaraná|olhos|👀🔴
+Lenda da mandioca|menina branca|🍠👧
+Cobra-grande|rio|🐍🌊
+Simpatia|copo d'água|🥛🙏
+Figa|mão fechada|✊🍀
+Mau-olhado|arruda|👁️🌿
+Arruda|orelha|🌿👂
+Pé de coelho|chaveiro|🐇🍀
+Ferradura|porta|🧲🐴
+Olho grego|azul|🧿
+Benzedeira|raminho|👵🌿
+Pular sete ondas|branco|🌊7️⃣
+Oferenda|flores no mar|🌹🌊
+Passar embaixo da escada|desvia|🪜🚶
+Chinelo virado|mãe|🩴🙃
+Manga com leite, a lenda|perigo?|🥭🥛
+Banho depois de comer|espera|🛀⏳
+Engolir chiclete|sete anos|🍬😧

@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { CATEGORIES, withCustom } from '../src/data/categories';
+import { existsSync, readFileSync } from 'node:fs';
+import { CATEGORIES, library } from '../src/data/categories';
 import { currentTurn, defaultSettings, newGame, publicView, reduce, roleOf, settle, startRound, tally, toLobby } from '../src/game/engine';
+import { awards, emptyDossier, record } from '../src/store/dossier';
 import type { GameState, Settings } from '../src/game/types';
 
 const seeded = (seed: number) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
@@ -17,20 +19,23 @@ const start = (n: number, s: Partial<Settings> = {}): GameState =>
   );
 const readyAll = (s: GameState) => s.order.reduce((a, by) => reduce(a, { type: 'ready', by }, ctx), s);
 
-test('conteúdo: 12 categorias, 25+ palavras e 10+ pares, completo nos dois idiomas', () => {
-  assert.equal(CATEGORIES.length, 12);
-  for (const c of CATEGORIES) {
-    assert.ok(c.words.length >= 25, c.id);
-    assert.ok(c.questions.length >= 10, c.id);
-    assert.equal(new Set(c.words.map((w) => w.word.pt)).size, c.words.length, `repetida em ${c.id}`);
-    for (const w of c.words) for (const t of [w.word.pt, w.word.en, w.hint.pt, w.hint.en]) assert.ok(t, `${c.id} ${w.word.pt}`);
-    for (const q of c.questions) {
-      assert.ok(q.kind && q.real.pt && q.real.en && q.fake.pt && q.fake.en, `${c.id} ${q.real?.pt}`);
-      assert.notEqual(q.real.pt, q.fake.pt);
-    }
-    for (const w of c.words) assert.ok(!w.hint.pt.toLowerCase().includes(w.word.pt.toLowerCase()), `dica entrega: ${w.word.pt}`);
-    assert.ok(c.questions.some((q) => q.kind === 'score') && c.questions.some((q) => q.kind === 'emoji'));
+test('conteúdo: 3 mil palavras sem repetição, todas com dica e ilustração existente', () => {
+  const words = CATEGORIES.flatMap((c) => c.words);
+  assert.ok(words.length >= 3000, String(words.length));
+  assert.equal(new Set(words.map((w) => w.word.pt.toLowerCase())).size, words.length);
+  assert.equal(new Set(words.map((w) => w.id)).size, words.length);
+  const total = (readFileSync('src/data/art.ts', 'utf8').match(/require/g) ?? []).length;
+  for (let i = 0; i < total; i++) assert.ok(existsSync(`assets/art/${i}.webp`));
+  for (const w of words) {
+    for (const t of [w.word.pt, w.word.en, w.hint.pt, w.hint.en]) assert.ok(t, w.word.pt);
+    assert.ok(w.word.art?.length && w.word.art.every((k) => k >= 0 && k < total), `sem figura: ${w.word.pt}`);
+    assert.ok(!w.hint.pt.toLowerCase().includes(w.word.pt.toLowerCase()), `dica entrega: ${w.word.pt}`);
   }
+  for (const c of CATEGORIES) {
+    assert.ok(c.words.length >= 25, `${c.id}: ${c.words.length}`);
+    for (const q of c.questions) assert.ok(q.kind && q.real.pt && q.real.en && q.fake.pt && q.fake.en && q.real.pt !== q.fake.pt, c.id);
+  }
+  assert.ok(library([], 'en').every((c) => c.words.every((w) => !w.ptOnly)));
 });
 
 test('palavra: papéis, conversa, voto e chute errado dão vitória aos convidados', () => {
@@ -57,6 +62,48 @@ test('chute certo rouba a vitória', () => {
   s = reduce(s, { type: 'accuse', targets: s.impostors }, ctx);
   s = reduce(s, { type: 'guess', by: s.impostors[0], index: s.options.findIndex((o) => o.pt === s.secret!.word!.pt) }, ctx);
   assert.equal(s.outcome!.reason, 'guessed');
+});
+
+test('papéis de festa: distribuição, segredos e pontos', () => {
+  const on = { guard: true, ally: true, vip: true };
+  assert.deepEqual(start(4, on).specials, {});
+  for (let i = 0; i < 60; i++) {
+    let s = start(7, on);
+    const { guard, ally, vip } = s.specials as Record<string, string>;
+    const imp = s.impostors[0];
+    assert.equal(new Set([guard, ally, vip, imp]).size, 4);
+    assert.equal(roleOf(s, vip)!.word, s.secret!.decoy);
+    assert.notEqual(s.secret!.decoy!.pt, s.secret!.word!.pt);
+    assert.equal(roleOf(s, vip)!.special, undefined);
+    assert.deepEqual(roleOf(s, ally)!.bosses, [imp]);
+    assert.equal(reduce(s, { type: 'inspect', by: vip, target: imp }, ctx), s);
+    s = reduce(s, { type: 'inspect', by: guard, target: imp }, ctx);
+    assert.equal(roleOf(s, guard)!.inspected!.impostor, true);
+    assert.equal(reduce(s, { type: 'inspect', by: guard, target: vip }, ctx), s);
+    const pub = JSON.stringify(publicView(s));
+    assert.ok(!pub.includes('inspected') && !pub.includes(JSON.stringify(s.secret!.decoy)));
+    assert.deepEqual(publicView(s).specials, {});
+    s = reduce(readyAll(s), { type: 'advance' }, ctx);
+    s = reduce(s, { type: 'accuse', targets: [guard] }, ctx);
+    assert.deepEqual([s.outcome!.deltas[ally], s.outcome!.deltas[vip], s.outcome!.deltas[imp], s.outcome!.deltas[guard]], [2, 2, 3, 0]);
+  }
+});
+
+test('dossiê: conta uma vez por rodada e premia quem merece', () => {
+  let d = emptyDossier;
+  let s = start(4);
+  for (let i = 0; i < 6; i++) {
+    s = reduce(readyAll(s), { type: 'advance' }, ctx);
+    const [a, b] = s.order.filter((x) => !s.impostors.includes(x));
+    for (const by of s.order) s = reduce(s, { type: 'vote', by, target: by === a ? b : a }, ctx);
+    d = record(d, publicView(s), 'x');
+    assert.equal(record(d, publicView(s), 'x'), d);
+    s = startRound(toLobby(s), CATEGORIES, ctx);
+  }
+  assert.ok(Object.values(d.people).every((p) => p.rounds === 6));
+  assert.equal(Object.values(d.people).reduce((n, p) => n + p.bicao, 0), 6);
+  const ids = awards(d).map((x) => x.id);
+  assert.ok(ids.includes('liar') && ids.includes('guilty') && ids.includes('feud') && !ids.includes('nose'));
 });
 
 test('empate no voto deixa o bicão escapar', () => {
@@ -143,7 +190,7 @@ test('não repete conteúdo até acabar, e limita os bicões', () => {
 });
 
 test('lista própria com uma palavra só ainda joga', () => {
-  const cats = withCustom([{ word: 'Kart', hint: '' }]);
+  const cats = library([{ word: 'Kart', hint: '' }], 'pt');
   let s = startRound(newGame({ ...defaultSettings, categories: ['custom'] }, start(3).players), cats, ctx);
   s = reduce(reduce(readyAll(s), { type: 'advance' }, ctx), { type: 'accuse', targets: s.impostors }, ctx);
   assert.equal(s.outcome!.reason, 'caught');

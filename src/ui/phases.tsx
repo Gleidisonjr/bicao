@@ -2,11 +2,13 @@ import { useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import Animated, { FadeInDown, useAnimatedStyle, useSharedValue, withTiming, ZoomIn } from 'react-native-reanimated';
 import { MAX_TEXT } from '@/game/engine';
-import type { L, Player, PublicState, QuestionKind, Role } from '@/game/types';
+import type { L, Player, PublicState, QuestionKind, Role, Special } from '@/game/types';
 import { useT } from '@/i18n';
 import { Bird } from './Bird';
 import { Paper } from './Canvas';
 import { buzz } from './haptics';
+import { play } from './sound';
+import { WordArt } from './WordArt';
 import { Button, Field, PlayerRow, T, Ticket } from './kit';
 import { C, noSelect, plume } from './theme';
 
@@ -67,8 +69,15 @@ export function RoleCard({ role, players, onOpened }: { role: Role; players: Pla
             ) : null}
           </>
         ) : null}
+        {/* Carrega as figuras antes de o convite abrir. */}
+        {!open ? (
+          <View style={{ position: 'absolute', opacity: 0 }}>
+            <WordArt art={role.word?.art} />
+          </View>
+        ) : null}
         {open && !role.impostor ? (
           <>
+            <WordArt art={role.word?.art} />
             <T v="strong" color={C.inkSoft} center>
               {l(role.category)}
             </T>
@@ -78,9 +87,22 @@ export function RoleCard({ role, players, onOpened }: { role: Role; players: Pla
             <T v="show" center color={C.ink} style={{ fontSize: word.length > 14 ? 34 : 46, lineHeight: word.length > 14 ? 40 : 52 }}>
               {word}
             </T>
-            <T v="small" center color={C.inkSoft}>
-              {t('youAreIn')}
-            </T>
+            {role.special ? (
+              <>
+                <T v="strong" center color={C.beakDark}>
+                  {t('youAre', { role: t(`role.${role.special}`) })}
+                </T>
+                <T v="small" center color={C.inkSoft}>
+                  {role.special === 'guard'
+                    ? t('guardText')
+                    : t('allyText', { names: (role.bosses ?? []).map((b) => nameOf(players, b)).join(', ') })}
+                </T>
+              </>
+            ) : (
+              <T v="small" center color={C.inkSoft}>
+                {t('youAreIn')}
+              </T>
+            )}
           </>
         ) : null}
       </View>
@@ -93,6 +115,44 @@ export function RoleCard({ role, players, onOpened }: { role: Role; players: Pla
         </T>
       </Animated.View>
     </Pressable>
+  );
+}
+
+/** Segurança: escolhe uma pessoa e descobre na hora. */
+export function Inspect({ role, players, me, onPick }: { role: Role; players: Player[]; me: string; onPick: (id: string) => void }) {
+  const { t } = useT();
+  if (role.special !== 'guard') return null;
+  if (role.inspected)
+    return (
+      <Ticket>
+        <T v="title" color={role.inspected.impostor ? C.redDark : C.ink}>
+          {t(role.inspected.impostor ? 'guardYes' : 'guardNo', { name: nameOf(players, role.inspected.target) })}
+        </T>
+        <T color={C.inkSoft}>{t('guardTip')}</T>
+      </Ticket>
+    );
+  return (
+    <View style={{ gap: 12 }}>
+      <T v="strong">{t('guardPick')}</T>
+      <View style={s.grid}>
+        {players
+          .filter((p) => p.id !== me)
+          .map((p) => (
+            <Pressable
+              key={p.id}
+              accessibilityRole="button"
+              onPress={() => {
+                buzz.tap();
+                onPick(p.id);
+              }}
+              style={[s.chip, noSelect]}
+            >
+              <Bird color={plume(p.color)} size={28} />
+              <T v="strong">{p.name}</T>
+            </Pressable>
+          ))}
+      </View>
+    </View>
   );
 }
 
@@ -244,7 +304,8 @@ export function Discuss({ state, spoken }: { state: PublicState; spoken: boolean
     if (left === 0 && !warned.current) {
       warned.current = true;
       buzz.bad();
-    }
+      play('timeUp');
+    } else if (left && left <= 5) play('tick');
   }, [left]);
   const mode = state.settings.mode;
   const total = state.settings.timer;
@@ -340,7 +401,21 @@ export function Guess({ state, onGuess }: { state: PublicState; onGuess?: (i: nu
       <View style={{ gap: 10 }}>
         {state.options.map((o, i) =>
           onGuess ? (
-            <Button key={i} kind="soft" label={l(o)} onPress={() => onGuess(i)} />
+            <Pressable
+              key={i}
+              accessibilityRole="button"
+              accessibilityLabel={l(o)}
+              onPress={() => {
+                play('drum');
+                onGuess(i);
+              }}
+              style={({ pressed }) => [s.option, noSelect, { opacity: pressed ? 0.7 : 1 }]}
+            >
+              <WordArt art={o.art} size={58} />
+              <T v="strong" style={{ fontSize: 18, flex: 1 }}>
+                {l(o)}
+              </T>
+            </Pressable>
           ) : (
             <T key={i} v="strong" center style={{ paddingVertical: 8 }}>
               {l(o)}
@@ -356,7 +431,12 @@ export function Result({ state }: { state: PublicState }) {
   const { t, l } = useT();
   const o = state.outcome!;
   const won = o.winner === 'guests';
-  useEffect(() => (won ? buzz.good() : buzz.bad()), [won]);
+  useEffect(() => {
+    if (won) buzz.good();
+    else buzz.bad();
+    play(won ? 'win' : 'bicao');
+  }, [won]);
+  const cast = (['guard', 'ally', 'vip'] as Special[]).filter((k) => state.specials[k]);
   const imps = state.impostors.map((id) => state.players.find((p) => p.id === id)).filter((p): p is Player => !!p);
   const count: Record<string, number> = {};
   Object.values(state.votes).forEach((v) => (count[v] = (count[v] ?? 0) + 1));
@@ -393,8 +473,26 @@ export function Result({ state }: { state: PublicState }) {
             <Reveal label={t('bicaoQuestion')} value={l(state.secret?.fake)} />
           </>
         ) : (
-          <Reveal label={t('theWord')} value={l(state.secret?.word)} big />
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <View style={{ flex: 1 }}>
+              <Reveal label={t('theWord')} value={l(state.secret?.word)} big />
+            </View>
+            <WordArt art={state.secret?.word?.art} size={110} />
+          </View>
         )}
+        {cast.length ? (
+          <View style={{ gap: 4 }}>
+            <T v="small" color={C.inkSoft}>
+              {t('specials')}
+            </T>
+            {cast.map((k) => (
+              <T key={k} v="strong" color={C.ink}>
+                {`${t(`role.${k}`)}: ${nameOf(state.players, state.specials[k]!)}`}
+                {k === 'vip' ? ` (${t('vipWord', { word: l(state.secret?.decoy) })})` : ''}
+              </T>
+            ))}
+          </View>
+        ) : null}
       </Ticket>
       {mode === 'draw' ? <Paper strokes={state.strokes} /> : null}
       <View style={{ gap: 4 }}>
@@ -438,7 +536,7 @@ const Reveal = ({ label, value, big }: { label: string; value: string; big?: boo
 );
 
 const s = StyleSheet.create({
-  card: { width: '100%', flexGrow: 1, minHeight: 380, maxHeight: 520, borderRadius: 22, overflow: 'hidden', backgroundColor: C.cream },
+  card: { width: '100%', flexGrow: 1, minHeight: 380, maxHeight: 540, borderRadius: 22, overflow: 'hidden', backgroundColor: C.cream },
   inside: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 12, padding: 24 },
   cover: {
     position: 'absolute',
@@ -456,6 +554,8 @@ const s = StyleSheet.create({
   },
   seal: { width: 150, height: 150, borderRadius: 75, backgroundColor: C.beak, alignItems: 'center', justifyContent: 'center', paddingLeft: 6 },
   fact: { alignItems: 'center' },
+  option: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 64, borderRadius: 14, paddingHorizontal: 14, backgroundColor: C.panel },
+  chip: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 46, borderRadius: 12, paddingHorizontal: 12, backgroundColor: C.panel },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   note: { width: '17%', flexGrow: 1, minHeight: 48, borderRadius: 10, backgroundColor: C.creamDim, alignItems: 'center', justifyContent: 'center' },
   said: { flexDirection: 'row', gap: 12, alignItems: 'center' },

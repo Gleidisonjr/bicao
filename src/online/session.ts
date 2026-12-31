@@ -1,7 +1,7 @@
 import * as Crypto from 'expo-crypto';
 import { useSyncExternalStore } from 'react';
 import nacl from 'tweetnacl';
-import { withCustom } from '@/data/categories';
+import { library } from '@/data/categories';
 import { getPrefs, setPrefs } from '@/store/prefs';
 import { b64, keysFrom, newKeys } from './crypto';
 import { MqttSocket } from './mqtt';
@@ -53,19 +53,19 @@ async function pickBroker(): Promise<number> {
   return -1;
 }
 
-const categories = () => withCustom(getPrefs().words);
+const categories = () => library(getPrefs().words, getPrefs().lang ?? 'pt');
 
 export const session = {
   get: () => room,
   host: () => (room instanceof HostRoom ? room : null),
   /** Devolve false quando nenhum servidor responde. */
-  async create(): Promise<boolean> {
+  async create(tv = false): Promise<boolean> {
     session.leave();
     const broker = await pickBroker();
     if (broker < 0) return false;
     const { name, online } = getPrefs();
     const code = makeCode(broker);
-    const h = new HostRoom(code, new MqttSocket(BROKERS[broker]), identity(), name, online, categories);
+    const h = new HostRoom(code, new MqttSocket(BROKERS[broker]), identity(), name, online, categories, undefined, tv);
     h.onSave = (hosting) => setPrefs({ hosting });
     attach(h);
     return true;
@@ -75,14 +75,14 @@ export const session = {
     if (!saved) return;
     room = null;
     const wire = new MqttSocket(BROKERS[brokerOf(saved.code)]);
-    const h = new HostRoom(saved.code, wire, identity(), getPrefs().name, saved.state.settings, categories, saved);
+    const h = new HostRoom(saved.code, wire, identity(), getPrefs().name, saved.state.settings, categories, saved, saved.tv);
     h.onSave = (hosting) => setPrefs({ hosting });
     attach(h);
   },
-  join(code: string) {
+  join(code: string, watch = false) {
     session.leave();
-    setPrefs({ lastRoom: code });
-    attach(new GuestRoom(code, new MqttSocket(BROKERS[brokerOf(code)]), identity(), getPrefs().name));
+    if (!watch) setPrefs({ lastRoom: code });
+    attach(new GuestRoom(code, new MqttSocket(BROKERS[brokerOf(code)]), identity(), getPrefs().name, watch));
   },
   leave() {
     if (!room) return;

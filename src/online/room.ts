@@ -46,6 +46,7 @@ export type RoomStatus = 'connecting' | 'joining' | 'in' | 'notfound' | 'full' |
 export type RoomView = {
   code: string;
   me: string;
+  hostId: string;
   isHost: boolean;
   status: RoomStatus;
   net: NetStatus;
@@ -66,6 +67,8 @@ export type HostSnapshot = {
   state: GameState;
   seqs: Record<string, number>;
   pubs: Record<string, string>;
+  /** Sala conduzida por uma tela que não joga. */
+  tv?: boolean;
 };
 
 export class HostRoom implements Room {
@@ -90,12 +93,13 @@ export class HostRoom implements Room {
     settings: Settings,
     private categories: () => Category[],
     saved?: HostSnapshot,
+    readonly tv = false,
   ) {
     this.me = playerId(keys.publicKey);
     this.secrets = roomSecrets(code);
     this.seqs = saved?.seqs ?? {};
     this.pubs = saved?.pubs ?? {};
-    this.state = saved?.state ?? newGame(settings, [{ id: this.me, name, color: 0, score: 0, online: true }]);
+    this.state = saved?.state ?? newGame(settings, tv ? [] : [{ id: this.me, name, color: 0, score: 0, online: true }]);
     for (const p of this.state.players) this.seen[p.id] = Date.now();
     wire.onStatus = (s) => {
       this.net = s;
@@ -154,6 +158,7 @@ export class HostRoom implements Room {
       case 'answer':
       case 'clue':
         return typeof m.text === 'string';
+      case 'inspect':
       case 'vote':
         return typeof m.target === 'string';
       case 'guess':
@@ -223,7 +228,7 @@ export class HostRoom implements Room {
   }
 
   private save() {
-    if (!this.done) this.onSave({ code: this.code, state: this.state, seqs: this.seqs, pubs: this.pubs });
+    if (!this.done) this.onSave({ code: this.code, state: this.state, seqs: this.seqs, pubs: this.pubs, tv: this.tv });
   }
 
   private broadcast(closed = false) {
@@ -249,6 +254,7 @@ export class HostRoom implements Room {
     return {
       code: this.code,
       me: this.me,
+      hostId: this.me,
       isHost: true,
       status: 'in',
       net: this.net,
@@ -305,6 +311,8 @@ export class GuestRoom implements Room {
     private wire: Transport,
     private keys: Keys,
     private name: string,
+    /** Só assiste: é a tela da TV. */
+    readonly watch = false,
   ) {
     this.me = playerId(keys.publicKey);
     this.secrets = roomSecrets(code);
@@ -340,7 +348,9 @@ export class GuestRoom implements Room {
     const skew = Date.now() - msg.now;
     this.state = { ...msg.state, endsAt: msg.state.endsAt && msg.state.endsAt + skew };
     const mine = msg.state.players.some((p) => p.id === this.me);
-    if (mine) {
+    if (this.watch) {
+      this.status = 'in';
+    } else if (mine) {
       this.wasIn = true;
       this.status = 'in';
       // Responde na chegada também: em segundo plano o navegador atrasa os relógios.
@@ -395,10 +405,11 @@ export class GuestRoom implements Room {
     return {
       code: this.code,
       me: this.me,
+      hostId: this.host ? playerId(this.host) : '',
       isHost: false,
       status: this.status,
       net: this.net,
-      hostAway: this.wasIn && Date.now() - this.lastState > GONE,
+      hostAway: (this.wasIn || this.watch) && this.lastState > 0 && Date.now() - this.lastState > GONE,
       state: this.state,
       role: this.role && this.role.round === this.state?.round ? this.role : null,
     };

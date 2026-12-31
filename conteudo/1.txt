@@ -1,0 +1,468 @@
+# animals|Animais|Animals|paw
+Cachorro|fiel|🐶
+Gato|independente|🐱
+Hamster|rodinha|🐹
+Coelho|orelhas|🐰
+Porquinho-da-índia|bochecha|🐹🌾
+Leão|juba|🦁
+Tigre|listras|🐯
+Onça-pintada|manchas|🐆
+Leopardo|árvore|🐆🌳
+Guepardo|velocidade|🐆💨
+Pantera|escuro|🐈‍⬛🌙
+Lince|neve|🐱❄️
+Lobo|uivo|🐺
+Raposa|esperta|🦊
+Hiena|risada|🐺😂
+Urso|abraço|🐻
+Urso-polar|gelo|🐻‍❄️
+Panda|bambu|🐼
+Coala|soneca|🐨
+Canguru|bolso|🦘
+Macaco|imitação|🐵🍌
+Gorila|força|🦍
+Orangotango|ruivo|🦧
+Mico-leão-dourado|nota de vinte|🐒✨
+Elefante|memória|🐘
+Rinoceronte|chifre|🦏
+Hipopótamo|boca|🦛
+Girafa|pescoço|🦒
+Zebra|pijama|🦓
+Camelo|sede|🐫
+Lhama|cuspe|🦙
+Cavalo|galope|🐴
+Burro|teimoso|🫏
+Pônei|baixinho|🐴🎀
+Unicórnio|arco-íris|🦄
+Vaca|leite|🐮
+Boi|rodeio|🐂
+Búfalo|manada|🐃
+Porco|lama|🐷
+Javali|presas|🐗
+Ovelha|lã|🐑
+Cabra|barba|🐐
+Bode|cheiro|🐐💨
+Veado|galhos na cabeça|🦌
+Capivara|calma|🦫🌿
+Castor|represa|🦫🪵
+Lontra|flutua|🦦
+Tatu|bolinha|🛡️🐾
+Tamanduá|formiga|🐜👅
+Bicho-preguiça|devagar|🦥
+Quati|rabo listrado|🦝🌳
+Guaxinim|lixo|🦝
+Gambá|cheiro forte|🦨
+Porco-espinho|abraço difícil|🦔
+Esquilo|noz|🐿️
+Rato|queijo|🐭🧀
+Camundongo|pequenino|🐭
+Morcego|ponta-cabeça|🦇
+Toupeira|enxerga mal|🕳️🐾
+Galinha|ovo|🐔
+Galo|despertador|🐓
+Pintinho|amarelo|🐥
+Pato|lagoa|🦆
+Ganso|bravo|🪿
+Cisne|elegante|🦢
+Peru|glu-glu|🦃
+Pavão|exibido|🦚
+Pombo|praça|🕊️
+Papagaio|repete|🦜
+Arara|colorida|🦜🌴
+Tucano|bico|🐦🌴
+Periquito|gaiola|🦜🏠
+Beija-flor|asas rápidas|🐦🌺
+Coruja|madrugada|🦉
+Águia|visão|🦅
+Gavião|mergulho|🦅🌳
+Urubu|careca|🦅☠️
+Pinguim|andar engraçado|🐧
+Flamingo|uma perna só|🦩
+Avestruz|corre|🪶🏃
+Bem-te-vi|canto|🐦🎶
+João-de-barro|construtor|🐦🏠
+Pardal|comum|🐦
+Quero-quero|gramado|🐦⚽
+Sapo|príncipe|🐸
+Perereca|parede|🐸💧
+Jacaré|dentes|🐊
+Crocodilo|lágrima|🐊💧
+Cobra|veneno|🐍
+Jiboia|aperto|🐍🌳
+Sucuri|rio|🐍🌊
+Lagarto|sol|🦎
+Lagartixa|parede|🦎🏠
+Camaleão|disfarce|🦎🌈
+Tartaruga|longa vida|🐢
+Jabuti|casco|🐢🌿
+Peixe|escamas|🐟
+Peixe-palhaço|anêmona|🐠
+Baiacu|incha|🐡
+Tubarão|barbatana|🦈
+Baleia|enorme|🐳
+Orca|preto e branco|🐋
+Golfinho|inteligente|🐬
+Foca|bate palma|🦭
+Piranha|mordida|🐟🩸
+Bagre|bigode|🐟🥸
+Cavalo-marinho|pai grávido|🐴🌊
+Estrela-do-mar|cinco pontas|⭐🌊
+Água-viva|queima|🪼
+Polvo|oito|🐙
+Lula|tinta|🦑
+Lagosta|chique|🦞
+Caranguejo|de lado|🦀
+Camarão|casca|🦐
+Ostra|pérola|🦪
+Caracol|casa nas costas|🐌
+Lesma|gosma|🐌💧
+Minhoca|terra|🪱
+Borboleta|transformação|🦋
+Mariposa|luz|🦋💡
+Lagarta|come folha|🐛
+Abelha|mel|🐝
+Vespa|ferrão|🐝😡
+Marimbondo|corre!|🐝🏃
+Formiga|trabalhadora|🐜
+Cupim|madeira|🐜🪵
+Joaninha|bolinhas|🐞
+Besouro|casca dura|🪲
+Barata|chinelo|🪳
+Mosca|sopa|🪰
+Mosquito|zumbido|🦟
+Pernilongo|madrugada|🦟🌙
+Pulga|coceira|🐶🪲
+Carrapato|gruda|🐄🪲
+Grilo|barulho no quarto|🦗
+Gafanhoto|salto|🦗🌾
+Cigarra|canta até|🦗🎶
+Aranha|teia|🕷️
+Escorpião|cauda|🦂
+Vaga-lume|brilho|🪲✨
+Libélula|helicóptero|🪰🌿
+Dinossauro|extinto|🦕
+Tiranossauro|braço curto|🦖
+Mamute|pelos|🦣
+Dodô|sumiu|🦤
+Vira-lata|caramelo|🐕
+Poodle|penteado|🐩
+Salsicha|comprido|🐕🌭
+Pug|respira alto|🐶😮‍💨
+Pit bull|forte|🐕💪
+Bulldog|carrancudo|🐶😠
+Pastor-alemão|polícia|🐕‍🦺👮
+Husky|olhos claros|🐺❄️
+Labrador|guia|🦮
+Gato siamês|olho azul|🐈💙
+# nature|Natureza|Nature|leaf
+Árvore|sombra|🌳
+Floresta|perder-se|🌲🌳
+Amazônia|pulmão|🌳🦜
+Cerrado|seco|🌾🌳
+Caatinga|espinhos|🌵☀️
+Mangue|lama|🌿🦀
+Flor|perfume|🌸
+Rosa|espinho|🌹
+Girassol|gira|🌻
+Margarida|bem me quer|🌼
+Tulipa|Holanda|🌷
+Orquídea|delicada|🪻
+Violeta|vasinho|🪻🪴
+Lótus|água|🪷
+Buquê|jogar|💐
+Cacto|espeta|🌵
+Suculenta|pouca água|🪴
+Samambaia|varanda|🌿🪴
+Bambu|cresce rápido|🎋
+Coqueiro|rede|🌴
+Pinheiro|dezembro|🌲
+Ipê|amarelo|🌳💛
+Trevo|sorte|🍀
+Folha|outono|🍂
+Raiz|embaixo|🌳⬇️
+Semente|futuro|🌱
+Grama|não pise|🌱🚫
+Cogumelo|úmido|🍄
+Musgo|pedra|🪨🌿
+Sol|calor|☀️
+Lua|fases|🌕
+Lua cheia|lobisomem|🌕🐺
+Estrela cadente|desejo|🌠
+Nuvem|formato|☁️
+Chuva|molhado|🌧️
+Garoa|São Paulo|🌦️
+Tempestade|medo|⛈️
+Raio|rápido|⚡
+Trovão|barulho|🌩️👂
+Arco-íris|sete|🌈
+Neve|branco|❄️
+Granizo|telhado|🌨️🧊
+Neblina|não enxergo|🌫️
+Orvalho|manhã|🌿💧
+Geada|frio do Sul|🥶🌾
+Vento|cabelo|🌬️
+Furacão|olho|🌀
+Tornado|roda|🌪️
+Redemoinho|saci|🌪️🍃
+Terremoto|treme|🌍💥
+Vulcão|lava|🌋
+Tsunami|onda gigante|🌊😱
+Avalanche|desce|🏔️❄️
+Enchente|água na rua|🌊🏠
+Seca|rachado|🏜️☀️
+Montanha|topo|⛰️
+Morro|subida|⛰️🏘️
+Serra|curvas|🏔️🌲
+Vale|entre|🏞️
+Cachoeira|queda|💦🏞️
+Rio|corrente|🏞️🌊
+Lago|calmo|🏞️🦆
+Mar|sal|🌊
+Onda|vai e vem|🌊🏄
+Praia deserta|ninguém|🏝️
+Areia|gruda|🏖️
+Duna|escorregar|🏜️
+Pedra|sapato|🪨
+Caverna|eco|🕳️🦇
+Penhasco|beirada|🏔️😰
+Gelo|escorrega|🧊
+Iceberg|parte escondida|🧊🌊
+Fogo|esquenta|🔥
+Fogueira|histórias|🔥🪵
+Fumaça|tosse|💨
+Lama|bota|🟤👢
+Poeira|espirro|💨🤧
+Pôr do sol|foto|🌇
+Nascer do sol|cedo|🌅
+Aurora boreal|cores no céu|🌌
+Eclipse|óculos especiais|🌑☀️
+Verão|férias|☀️🏖️
+Inverno|coberta|❄️🧣
+Outono|cai|🍁
+Primavera|alergia|🌷🤧
+Coral|colorido|🪸
+Concha|som do mar|🐚
+Ninho|gravetos|🪺
+Teia de aranha|canto|🕸️
+Colmeia|cera|🐝🍯
+Formigueiro|não pise|🐜⛰️
+Pérola|colar|🦪⚪
+Diamante|para sempre|💎
+Ouro|garimpo|🪙✨
+Petróleo|poço|🛢️
+Carvão|preto|⚫🔥
+Oásis|miragem|🏝️🏜️
+# clothes|Roupas e acessórios|Clothes|tshirt-crew-outline
+Camiseta|básica|👕
+Camisa social|botão|👔
+Regata|calor|🎽
+Moletom|conforto|🧥😌
+Jaqueta|moto|🧥🏍️
+Casaco|inverno|🧥
+Terno|formatura|🤵
+Gravata|nó|👔🎀
+Gravata-borboleta|garçom|🎀🤵
+Colete|sem manga|🦺
+Calça jeans|azul|👖
+Legging|academia|👖💪
+Bermuda|joelho|🩳
+Short|curto|🩳☀️
+Saia|roda|👗💃
+Vestido|zíper nas costas|👗
+Vestido de noiva|branco|👰
+Pijama|dormir|👕😴
+Roupão|spa|🥋🛁
+Cueca|gaveta|🩲
+Calcinha|varal|🩲🎀
+Sutiã|alívio ao tirar|👙😌
+Meia|some o par|🧦
+Meia furada|dedão|🧦🕳️
+Meia-calça|desfia|🧦🦵
+Biquíni|marquinha|👙
+Sunga|piscina|🩲🏊
+Maiô|inteiro|🩱
+Quimono|faixa|👘
+Macacão|uma peça só|👖🔧
+Uniforme|todos iguais|🥋👮
+Jaleco|branco|🥼
+Tênis|cadarço|👟
+Tênis novo|não pisa|👟✨
+Chinelo|dedo|🩴
+Sandália|aberta|👡
+Salto alto|dor no pé|👠
+Sapatilha|bailarina|🩰
+Sapato social|engraxar|👞
+Bota|vaqueiro|🥾
+Bota de chuva|poça|👢🌧️
+Pantufa|bichinho|🥿🐰
+Patins|equilíbrio|🛼
+Chapéu|aba|👒
+Boina|artista|🧢🎨
+Touca|orelha|🧶❄️
+Chapéu de palha|junho|👒🌽
+Cartola|coelho|🎩
+Capacete|obrigatório|⛑️
+Coroa|cabeça|👑
+Tiara|princesa|👑👧
+Laço|cabelo|🎀
+Presilha|franja|💇🎀
+Peruca|falso|💇🥸
+Bandana|pirata|🏴‍☠️🧣
+Cachecol|pescoço|🧣
+Luva|dedos|🧤
+Cinto|furo|👖➰
+Suspensório|vovô|👖👴
+Óculos escuros|estilo|🕶️
+Lente de contato|cai no chão|👁️💧
+Brinco|orelha|👂💎
+Colar|pescoço|📿
+Pulseira|braço|📿💪
+Anel|dedo|💍
+Aliança|compromisso|💍❤️
+Piercing|furo|👃💍
+Tatuagem|para sempre|💪🖋️
+Relógio de pulso|braço|⌚
+Bolsa|cabe tudo|👜
+Pochete|cintura|👝
+Mochila de escola|pesada|🎒
+Nécessaire|zíper|👝💄
+Leque|abana|🪭
+Bengala|apoio|🦯
+Batom|boca|💄
+Esmalte|cor na mão|💅
+Rímel|chorar borra|👁️🖤
+Perfume|cheiro|🧴🌸
+Maquiagem|espelho|💄🪞
+Cílios postiços|cola|👁️✨
+Unha postiça|comprida|💅✨
+Máscara|esconder|🎭
+Capa de chuva|plástico|🧥🌧️
+Crocs|furinhos|🩴🐊
+Moda|tendência|💃👗
+Brechó|segunda mão|👗🏷️
+Etiqueta|coça|🏷️👕
+Botão|cai|🔘
+Zíper|emperra|👖😣
+Bolso|moeda|👖🪙
+Capa de super-herói|voar|🦸
+# body|Corpo e saúde|Body and health|heart-pulse
+Cabeça|pensar|👤
+Cabelo|corte|💇
+Careca|brilha|👨‍🦲
+Franja|arrependimento|💇😬
+Olho|piscar|👁️
+Sobrancelha|expressão|🤨
+Nariz|cheiro|👃
+Orelha|ouvir|👂
+Boca|falar|👄
+Língua|gosto|👅
+Dente|escovar|🦷
+Dente de leite|fada|🦷🧚
+Dente do siso|arrancar|🦷😖
+Bigode|italiano|🥸
+Barba|lenhador|🧔
+Bochecha|beijo|😊💋
+Queixo|cair de surpresa|😮⬇️
+Covinha|sorriso|😊
+Pescoço|torcicolo|🦒🧣
+Ombro|chorar|🥺🤗
+Braço|flexão|💪
+Cotovelo|dor de amor|💪💔
+Mão|cinco|🖐️
+Dedo|apontar|☝️
+Polegar|joinha|👍
+Mindinho|promessa|🤙
+Unha|roer|💅
+Barriga|cheia|🫃
+Umbigo|botão|👶⭕
+Costas|coceira|🧍🔙
+Bunda|sentar|🍑
+Perna|cruzar|🦵
+Joelho|ralado|🦵🩹
+Pé|chulé|🦶
+Dedinho do pé|quina|🦶😭
+Calcanhar|Aquiles|🦶🏹
+Osso|cachorro adora|🦴
+Esqueleto|Halloween|💀
+Caveira|perigo|☠️
+Cérebro|pensar|🧠
+Coração|acelera|❤️
+Pulmão|respirar|🫁
+Estômago|ronco|🍽️😋
+Sangue|vermelho|🩸
+Músculo|academia|💪
+Pele|sol|🧴
+Pinta|mapa|👤⚫
+Sarda|ruivo|👩‍🦰
+Espinha|dia da festa|😳🔴
+Ruga|tempo|👵
+Cicatriz|história|🩹📖
+Olheira|noite mal dormida|🐼😴
+Suor|calor|💦
+Lágrima|cebola|😢
+Meleca|escondido|🤧
+Chulé|sapato|👟🤢
+Pum|silêncio culpado|💨😳
+Arroto|refrigerante|🥤😮‍💨
+Soluço|susto|😮💧
+Espirro|saúde!|🤧
+Bocejo|contagia|🥱
+Ronco|dormir junto|😴📢
+Tosse|xarope|😷
+Febre|termômetro|🤒
+Gripe|lenço|🤧🛏️
+Dor de cabeça|silêncio, por favor|🤕
+Dor de barriga|correr|😖🚽
+Enjoo|barco|🤢
+Vômito|festa ruim|🤮
+Diarreia|banheiro|🚽🏃
+Alergia|coça|🤧🌸
+Catapora|bolinhas|🤒🔴
+Cãibra|perna|🦵⚡
+Torcicolo|virar|🤕🔄
+Insônia|carneirinhos|🛌🐑
+Sonambulismo|andar|🚶😴
+Sono|bocejo|😴
+Cochilo|vinte minutos|😴⏰
+Curativo|dodói|🩹
+Gesso|assinaturas|🩼✍️
+Muleta|apoio|🩼
+Cadeira de rodas|acesso|🦽
+Injeção|medo|💉
+Vacina|gotinha|💉🛡️
+Soro|gotejar|💧🏥
+Remédio|horário|💊
+Xarope|colher|🍯🥄
+Termômetro|número|🌡️
+Raio-X|osso|🩻
+Estetoscópio|escuta|🩺
+Ambulância|passagem|🚑
+Cirurgia|anestesia|🏥🔪
+Aparelho nos dentes|sorriso metálico|🦷⚙️
+Massagem|relaxar|💆
+Acupuntura|agulha|💆📍
+Dieta|segunda-feira|🥗
+Banho|cantar|🛀
+Banho gelado|coragem|🚿🥶
+Espelho do banheiro|embaça|🪞🛁
+Papel higiênico|acabou!|🧻
+Xampu|olho arde|🧴🫧
+Condicionador|sobra|🧴
+Pasta de dente|aperta|🪥
+Fio dental|dentista pergunta|🦷🧵
+Desodorante|axila|🧴💪
+Protetor labial|perde sempre|👄🧴
+Cotonete|orelha|👂⚪
+Barbeador|corte|🪒
+Pente|embaraçado|💇
+Secador|barulho quente|💇💨
+Chapinha|liso|💇🔥
+Fralda|bebê|👶💩
+Parto|nove meses|🤰
+Gravidez|desejo|🤰🍓
+Gêmeos|igual|👯
+Yoga|respira|🧘
+Meditação|silêncio|🧘✨
+Ginástica laboral|todo mundo levanta|🙆💼
+Abdominal|segunda desiste|🏋️😫
+Selfie|braço|🤳

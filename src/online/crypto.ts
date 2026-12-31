@@ -28,8 +28,8 @@ const parse = (b: Uint8Array | null) => {
 
 /** Do código da sala saem o endereço (tópico) e a chave que cifra tudo. */
 export function roomSecrets(code: string) {
-  const h = nacl.hash(enc.encode('bicao/1/' + code));
-  return { topic: 'bicao/1/' + hex(h.slice(32, 48)), key: h.slice(0, 32) };
+  const h = nacl.hash(enc.encode('bicao/2/' + code));
+  return { topic: 'bicao/2/' + hex(h.slice(32, 48)), key: h.slice(0, 32) };
 }
 
 export function seal(value: unknown, key: Uint8Array) {

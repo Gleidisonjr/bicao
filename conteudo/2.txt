@@ -1,0 +1,468 @@
+# vehicles|Transportes|Transport|car-outline
+Carro|garagem|🚗
+Fusca|soco no braço|🚗🪲
+Carro velho|empurra|🚙💨
+Carro elétrico|tomada|🚗🔌
+Carro de corrida|pit stop|🏎️
+Conversível|vento|🚗🌬️
+Limusine|comprida|🚘🎩
+Táxi|amarelo ou branco|🚕
+Van|turma|🚐
+Kombi|pastel|🚐✌️
+Perua escolar|criançada|🚌🎒
+Ônibus|corredor|🚌
+Ônibus lotado|sovaco|🚌😰
+Ponto de ônibus|espera|🚏
+Caminhão|estrada|🚚
+Caminhão de lixo|cheiro|🚛🗑️
+Caminhão de bombeiro|escada|🚒
+Caminhão de mudança|caixa|🚚📦
+Carreta|comprida|🚛
+Trator|fazenda|🚜
+Viatura|sirene|🚓
+Moto|capacete|🏍️
+Motoneta|Itália|🛵
+Motoboy|corredor|🛵📦
+Bicicleta|pedal|🚲
+Bicicleta ergométrica|sai do lugar não|🚴🏠
+Patinete|uma perna|🛴
+Patinete elétrico|calçada|🛴⚡
+Skate elétrico|bateria|🛹⚡
+Carrinho de bebê|empurrar|👶🛒
+Carrinho de mercado|roda torta|🛒
+Carroça|cavalo|🐴🛞
+Carruagem|abóbora|🎃🐴
+Trem-bala|Japão|🚅
+Maria-fumaça|apito|🚂
+Vagão|atrás do outro|🚃
+Bonde|Santa Teresa|🚋
+Teleférico|pendurado|🚡
+Montanha-russa|grito|🎢
+Helicóptero|hélice|🚁
+Avião de papel|dobradura|📄✈️
+Jatinho|rico|🛩️💰
+Asa-delta|pular|🪂⛰️
+Paraquedas|puxar|🪂
+Balão de ar quente|cesto|🎈🔥
+Dirigível|devagar no céu|☁️🎈
+Foguete|contagem|🚀
+Disco voador|luz|🛸
+Drone|filmar|🚁📷
+Barco|balança|⛵
+Lancha|rico no domingo|🚤
+Navio|porto|🚢
+Navio pirata|bandeira|🏴‍☠️⛵
+Canoa|furada|🛶
+Jangada|Ceará|⛵🌴
+Caiaque|remo|🛶💪
+Jet ski|onda|🌊🏍️
+Submarino|embaixo|🌊⚓
+Balsa|atravessar|⛴️
+Bote salva-vidas|emergência|🛟
+Pedalinho|cisne|🦢⚓
+Volante|girar|🛞
+Buzina|irritante|📯🚗
+Pneu furado|macaco|🛞😩
+Cinto de segurança|clique|🚗🛡️
+Retrovisor|atrás|🚗🪞
+Porta-malas|bagagem|🚗🧳
+Banco de trás|crianças|🚗👧
+Embreagem|carro morre|🚗🦶
+Baliza|suor|🚗🅿️
+Multa|radar|🚗💸
+Radar|sorriso|📸🚗
+Lombada|devagar|🚧🚗
+Buraco na rua|susto|🕳️🚗
+Rotatória|quem entra?|🔄🚗
+Engarrafamento|paciência|🚗🚙
+Estacionamento|onde deixei?|🅿️
+Flanelinha|vai, vai, vai|🚗👋
+Lava-jato|espuma|🚗🫧
+Gasolina|preço|⛽
+Carona|dividir|🚗👍
+Autoescola|nervoso|🚗🎓
+Carteira de motorista|foto feia|🪪🚗
+Placa de trânsito|aviso|🛑
+Pare|octógono|🛑✋
+Faixa de pedestre|zebra|🚶🦓
+Ponte|atravessar|🌉
+Túnel|sinal cai|🚇🌑
+Viaduto|por cima|🌉🚗
+Oficina mecânica|graxa|🔧🚗
+Caixa-preta|acidente|✈️⬛
+Turbulência|aperta o braço|✈️😱
+Primeira classe|taça|✈️🥂
+Aeromoça|café ou suco|👩‍✈️☕
+# school|Escola|School|school-outline
+Lápis|apontar|✏️
+Caneta|emprestar|🖊️
+Caneta sem tinta|risca, risca|🖊️😤
+Borracha|erro|✏️❌
+Apontador|raspinha|✏️🗑️
+Lapiseira|quebra|✏️💔
+Canetinha|tampa perdida|🖍️
+Giz de cera|colorir|🖍️🎨
+Lápis de cor|caixa de 24|🖍️🌈
+Régua|reto|📏
+Esquadro|triângulo|📐
+Compasso|círculo|📐⭕
+Transferidor|ângulo|📐🔢
+Caderno|espiral|📓
+Livro|página|📖
+Agenda|recado|📔
+Dicionário|significado|📚🔤
+Estojo|zíper|👝✏️
+Cola|gruda|🧴📄
+Cola colorida|mancha|🎨🧴
+Durex|ponta some|📎📄
+Clipe|papel|📎
+Grampeador|clac|📎🔨
+Papel crepom|trabalho|🎀📜
+Cartolina|véspera|📜🖍️
+Mochila com rodinhas|escada|🎒🛞
+Lancheira|suco|🍱
+Cantina|fila|🍔🏫
+Recreio|corre|🏃🔔
+Lousa|apagar|👩‍🏫
+Giz|pó|👩‍🏫⚪
+Carteira escolar|chiclete embaixo|🪑🍬
+Fundão|bagunça|🪑😎
+Chamada|presente!|📋✋
+Falta|desculpa|📋❌
+Prova|estudar|📝
+Prova surpresa|pânico|📝😱
+Cola na prova|papelzinho|🤫📝
+Gabarito|conferir|📝✅
+Nota vermelha|esconder|📉😰
+Boletim|pais|📄👨‍👩‍👧
+Recuperação|férias menores|📚😭
+Vestibular|futuro|📝🎓
+Enem|novembro|📝🚪
+Portão fechado|atraso|🚪😭
+Redação|trinta linhas|📝🤔
+Tabuada|decorar|✖️🔢
+Matemática|x|➗
+Fração|pizza|🍕➗
+História|datas|🏛️📜
+Geografia|mapa|🗺️🌎
+Química|mistura|🧪
+Física|maçã|🍎⬇️
+Biologia|célula|🧬
+Inglês|verb to be|🇬🇧📖
+Educação física|quadra|🤸
+Queimada|desviar|🤾
+Laboratório|cuidado|🔬
+Feira de ciências|vulcão|🌋🧪
+Diretoria|encrenca|🚪😨
+Bilhete para os pais|assinar|✉️😬
+Reunião de pais|segredo revelado|👨‍👩‍👧🏫
+Trabalho em grupo|um faz tudo|👥📄
+Lição de casa|cachorro comeu|📚🐶
+Excursão|ônibus|🚌🎒
+Autorização|assinatura|📄✍️
+Formatura|chapéu voando|🎓
+Diploma|parede|📜🎓
+TCC|desespero|📚😵
+Orientador|sumiu|👨‍🏫👻
+Bandejão|suco colorido|🍛🎓
+Calouro|tinta|🎓🎨
+República|louça|🏠🎓
+Crachá de visitante|devolver|🪪
+Carimbo|tinta|📮
+Mapa-múndi|parede|🗺️
+Globo terrestre|girar|🌍
+Tabela periódica|decorar|🧪🔢
+Calculadora|conta|🧮
+Microscópio|pequeno|🔬👀
+Tinta guache|dedo|🎨
+Pincel|parede ou tela|🖌️
+Massinha|cheiro|🟡🖐️
+Tesoura sem ponta|segura|✂️
+Bola de papel|lixeira|📄🏀
+Aluno novo|quem é?|🧑‍🎓❓
+Nerd|óculos|🤓
+Professora substituta|festa|👩‍🏫🎉
+Crush da escola|corredor|😍🏫
+Bullying|errado|😢🚫
+Hino nacional|segunda-feira|🇧🇷🎶
+Festa junina da escola|dança|💃🌽
+Olimpíada de matemática|medalha|🏅➗
+# tech|Tecnologia|Technology|laptop
+Celular|bolso|📱
+Celular descarregado|desespero|🪫📱
+Tela quebrada|chorar|📱💔
+Tijolão|jogo da cobrinha|📱🧱
+Carregador|emprestar|🔌📱
+Tomada|três pinos|🔌
+Bateria|porcentagem|🔋
+Computador|mesa|🖥️
+Notebook|dobra|💻
+Tablet|vovó|📱📖
+Teclado|digitar|⌨️
+Mouse|clique|🖱️
+Monitor|duas telas|🖥️🖥️
+Impressora sem tinta|cartucho|🖨️😡
+Disquete|salvar|💾
+CD|riscado|💿
+DVD|locadora|📀
+Fita cassete|caneta|📼✏️
+Videocassete|rebobinar|📼
+Pen drive|perder|💾🔑
+Nuvem de arquivos|guardar|☁️💾
+Wi-Fi|senha|🛜
+Senha do Wi-Fi|visita pergunta|🛜🔑
+Roteador|luzinha|📡
+Internet caiu|vida real|🛜❌
+4G|sinal|📶
+Bluetooth|parear|🎧📶
+Fone sem fio|perder um|🎧
+Caixa de som|praia|🔊
+Televisão|sala|📺
+Antena|palha de aço|📡📺
+Videogame|controle|🎮
+Relógio inteligente|passos|⌚❤️
+Câmera|sorria|📷
+Câmera de segurança|sorria, você está|📹
+Filmadora|fita|📹🎞️
+Robô|obedece|🤖
+Robô aspirador|bate na parede|🤖🧹
+Inteligência artificial|pergunta|🤖🧠
+Assistente de voz|não entendi|🗣️🤖
+Realidade virtual|óculos|🥽
+Aplicativo|baixar|📲
+Atualização|agora não|🔄📱
+Vírus de computador|clicou|🦠💻
+Hacker|capuz|🧑‍💻
+Golpe do Pix|parente pedindo|💸🎭
+Pix|na hora|💸📱
+QR code|câmera|📱⬛
+E-mail|anexo|📧
+Spam|príncipe|📧🚫
+Grupo da família|bom dia|👨‍👩‍👧📱
+Figurinha|resposta|📱😂
+Áudio de cinco minutos|preguiça|🎙️⏳
+Visto por último|ignorado|👀📱
+Emoji|carinha|😀
+Meme|rir|🤣📱
+Hashtag|jogo da velha|#️⃣
+Curtida|coração|❤️📱
+Seguidor|número|👥📈
+Influenciador|publi|🤳💰
+Live|ao vivo|🔴📱
+Stories|24 horas|📱⏳
+Textão|opinião|📱📜
+Cancelamento|internet brava|❌📢
+Bloquear|ex|🚫👤
+Curtir foto antiga|deslize|😳❤️
+Vídeo de gatinho|fofo|🐱📱
+Tutorial|passo a passo|📹🛠️
+Podcast|dois microfones|🎙️
+Streaming|assinatura|📺💳
+Maratonar série|só mais um|📺🍿
+Compartilhar tela|aba errada|💻😳
+Você está no mudo|reunião|🔇
+Videochamada|cabelo arrumado|💻👋
+Pular anúncio|cinco segundos|⏭️
+Aceitar cookies|sempre aceita|🍪💻
+Não sou um robô|semáforos|☑️🤖
+Esqueci a senha|sempre|🔑😩
+Print|prova|📸📱
+Corretor automático|vergonha|📱✏️
+Modo avião|decolar|✈️📱
+GPS|recalculando|📍
+Satélite|órbita|🛰️
+Controle do ar-condicionado|briga|🎛️❄️
+Chip|bandeja|📱🔲
+Telefone fixo|vó|☎️
+Orelhão|ficha|📞🏙️
+Lista telefônica|grossa|📞📖
+Trote|risada|📞🤡
+Telemarketing|desligar|🎧📞
+Máquina de escrever|tec tec|⌨️📄
+Pager|bipe|📟
+Código de barras|bipe|📊🛒
+Leitor de digital|dedo|👆🔒
+Impressora 3D|camadas|🖨️🧊
+Código-fonte|ponto e vírgula|🧑‍💻📜
+Bug|inseto|🐛💻
+Tela azul|reiniciar|💻🟦
+Criptomoeda|sobe e desce|🪙📉
+# home|Casa|Home|home-outline
+Sofá|visita|🛋️
+Poltrona|do pai|🛋️👨
+Rede|balançar|🌴😴
+Cama|segunda-feira|🛏️
+Beliche|em cima|🛏️🪜
+Berço|bebê|👶🛏️
+Colchão|pular|🛏️🤸
+Lençol de elástico|dobrar é impossível|🛏️😤
+Edredom|quentinho|🛏️❄️
+Guarda-roupa|bagunça|🚪👗
+Cabide|pendurar|👔🪝
+Gaveta|tralha|🗄️
+Criado-mudo|do lado|🛏️💡
+Abajur|leitura|💡
+Lâmpada|ideia|💡✨
+Lustre|teto|💡💎
+Interruptor|clique|💡👆
+Cortina|claridade|🪟
+Janela|vista|🪟🌳
+Porta|bater|🚪
+Maçaneta|girar|🚪✊
+Campainha|corre|🔔🚪
+Olho mágico|quem é?|👁️🚪
+Tapete|sujeira embaixo|🧶🏠
+Capacho|bem-vindo|🚪👟
+Quadro|torto|🖼️
+Porta-retrato|família|🖼️👨‍👩‍👧
+Vaso|quebra|🏺
+Mesa|jantar|🪑🍽️
+Cadeira|sentar|🪑
+Banquinho|alcançar|🪑⬆️
+Cadeira de balanço|vovó|🪑👵
+Estante|livros|📚
+Fogão|quatro bocas|🍳🔥
+Forno|assar|🥧🔥
+Micro-ondas|bipe|🍿⏲️
+Panela|tampa|🥘
+Panela de pressão|chiado|🥘💨
+Frigideira|ovo|🍳
+Chaleira|apito|🫖
+Garrafa térmica|café|☕🌡️
+Filtro de barro|água boa|🏺💧
+Bebedouro|galão|💧🥤
+Copo|quebrar|🥛
+Copo de requeijão|reaproveitar|🥛🧀
+Xícara|asa|☕
+Caneca|favorita|☕😍
+Prato|quebra em casamento|🍽️
+Garfo|espetar|🍴
+Faca|afiada|🔪
+Colher|sopa|🥄
+Colher de pau|chinelada parente|🥄👵
+Escorredor|macarrão|🍝💧
+Ralador|dedo|🧀🩹
+Abridor de lata|força|🥫
+Saca-rolhas|torcer|🍷🔩
+Pote de sorvete|feijão|🍨🫘
+Pote sem tampa|mistério|🫙❓
+Pano de prato|vaca bordada|🍽️🐮
+Avental|sujo|👩‍🍳
+Fósforo|riscar|🔥🪵
+Isqueiro|some|🔥🤏
+Pia cheia|quem lava?|🍽️😩
+Esponja|espuma|🧽
+Detergente|bolha|🫧
+Balde|goteira|🪣
+Rodo|puxa|🧹💧
+Pá de lixo|agachar|🧹🗑️
+Aspirador de pó|cachorro odeia|🌪️🧹
+Lixeira|pedal|🗑️
+Saco de lixo|vazou|🗑️🤢
+Máquina de lavar|gira|🧺🔄
+Varal|prendedor|👕☀️
+Prendedor de roupa|aperta|👕🤏
+Ferro de passar|vapor|👕🔥
+Cesto de roupa suja|transborda|🧺
+Tanque|quintal|🧼👕
+Chuveiro|cantar|🚿
+Chuveiro queimado|grito|🚿🥶
+Banheira|patinho|🛁
+Vaso sanitário|trono|🚽
+Descarga|barulho|🚽🌊
+Desentupidor|emergência|🪠
+Toalha molhada|em cima da cama|🛏️💦
+Box do banheiro|vidro|🚿🪟
+Escovinha de vaso|ninguém quer|🚽🪥
+Ar-condicionado|briga|❄️🏠
+Aquecedor|inverno|🔥🏠
+Goteira|balde|💧🪣
+Mofo|parede|🦠🏠
+Varanda|vista|🌇🪴
+Quintal|varal|🏡🌳
+Garagem|bagunça|🏠🚗
+Sótão|poeira|🏠🕸️
+Porão|medo|🏚️🌑
+Telhado|gato|🏠🐈
+Laje|churrasco|🏠☀️
+Piscina de plástico|encher|🏊🏠
+Mangueira|jardim|🌿💦
+Portão|cachorro atrás|🚪🐕
+Muro|vizinho|🧱
+Caixa d'água|telhado|💧🏠
+Caixa de correio|conta|📬
+Conta de luz|susto|💡💸
+Aluguel|dia dez|🏠💸
+Condomínio|reunião|🏢💸
+Síndico|reclamar|🏢👨‍💼
+Porteiro|bom dia|🏢👋
+Vizinho barulhento|furadeira|🔊😡
+Fofoqueira da rua|janela|👵🪟
+Mudança|caixas|📦🏠
+Visita surpresa|esconder a bagunça|🚪😱
+Faxina|sábado|🧹✨
+Diarista|chave|🧹👩
+Imã de geladeira|pizzaria|🧲
+Ratoeira|queijo|🪤
+Veneno de barata|cheiro|🪳☠️
+Vela de sete dias|santo|🕯️🙏
+Santo na estante|proteção|🙏🖼️
+Cofrinho|porquinho|🐷🪙
+Extensão elétrica|gambiarra|🔌➰
+Casa da árvore|infância|🌳🏠
+Casinha de cachorro|telhado|🐕🏠
+Apartamento|andar|🏢
+Cobertura|rico|🏢🌇
+Mansão|escadaria|🏰💰
+Barraco|telha|🛖
+# tools|Ferramentas e obra|Tools|hammer-wrench
+Martelo|dedo|🔨
+Prego|parede|🔨📍
+Parafuso|sobra|🔩
+Chave de fenda|girar|🪛
+Chave inglesa|ajusta|🔧
+Alicate|aperta|🔧✊
+Serrote|vai e vem|🪚
+Furadeira|domingo de manhã|🔩📢
+Machado|lenha|🪓
+Motosserra|terror|🪚😱
+Escada de abrir|azar embaixo|🪜
+Trena|medida|📏🏠
+Nível|bolha|📏🫧
+Caixa de ferramentas|pai|🧰
+Fita isolante|gambiarra|⚫🔌
+Super cola|dedo grudado|🧴🤏
+Pá|buraco|⛏️🕳️
+Picareta|pedra|⛏️
+Enxada|roça|🌱⛏️
+Ancinho|folhas|🍂🧹
+Carrinho de mão|uma roda|🧱🛞
+Tijolo|parede|🧱
+Cimento|seca|🧱💧
+Areia de obra|gato|🏗️🐈
+Betoneira|gira|🏗️🔄
+Guindaste|alto|🏗️
+Andaime|altura|🏗️😰
+Tinta de parede|cheiro|🎨🏠
+Rolo de pintura|respingo|🖌️🏠
+Lixa|áspero|🪵✋
+Corda|nó|🪢
+Corrente|elo|⛓️
+Gancho|pirata|🪝
+Ímã|atrai|🧲
+Agulha|palheiro|🪡
+Linha|costura|🧵
+Novelo de lã|gato|🧶
+Máquina de costura|pedal|🧵⚙️
+Botijão de gás|música do caminhão|🔥🛢️
+Extintor|vermelho|🧯
+Gambiarra|funciona|🔌🔧
+Reforma|nunca acaba|🏠🔨
+Placa de obra|atenção|🚧
+Balança|segunda-feira|⚖️
+Lupa|detetive|🔍
+Pilha|controle|🔋🔦
+Gerador|falta de luz|⚡🏠
+Alavanca|força|🎚️
+Engrenagem|gira|⚙️
+Mola|pula|➰⬆️

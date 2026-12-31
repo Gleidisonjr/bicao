@@ -12,8 +12,9 @@ export default function Home() {
   const router = useRouter();
   const win = useWindowDimensions();
   const { sala } = useLocalSearchParams<{ sala?: string }>();
+  const wide = win.width >= 760;
   const width = Math.min(win.width, 520);
-  const bird = Math.min(width * 0.94, (win.height - 430) / 0.62, 460);
+  const bird = Math.min(width * 0.94, (win.height - (wide ? 520 : 430)) / 0.62, 460);
   // Link de convite: abre direto na entrada da sala.
   if (sala) return <Redirect href={{ pathname: '/online', params: { sala } }} />;
   return (
@@ -22,6 +23,7 @@ export default function Home() {
       footer={
         <View style={s.links}>
           <Link label={t('how')} onPress={() => router.push('/how')} />
+          <Link label={t('dossier')} onPress={() => router.push('/dossie')} />
           <Link label={t('myWords')} onPress={() => router.push('/words')} />
           <Link label={t('options')} onPress={() => router.push('/options')} />
         </View>
@@ -41,6 +43,7 @@ export default function Home() {
         <View style={s.door}>
           <Entry icon="cellphone" title={t('local')} sub={t('localSub')} main onPress={() => router.push('/local/setup')} />
           <Entry icon="earth" title={t('online')} sub={t('onlineSub')} onPress={() => router.push('/online')} />
+          {wide ? <Entry icon="television" title={t('tv')} sub={t('tvSub')} onPress={() => router.push('/tv')} /> : null}
         </View>
       </View>
     </Screen>
@@ -73,5 +76,5 @@ function Entry({ icon, title, sub, main, onPress }: { icon: string; title: strin
 const s = StyleSheet.create({
   door: { gap: 12 },
   entry: { minHeight: 78, borderRadius: 18, paddingHorizontal: 20, paddingVertical: 12, flexDirection: 'row', alignItems: 'center', gap: 16 },
-  links: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 8 },
+  links: { flexDirection: 'row', justifyContent: 'space-between', flexWrap: 'wrap', columnGap: 14, rowGap: 10, paddingVertical: 8 },
 });

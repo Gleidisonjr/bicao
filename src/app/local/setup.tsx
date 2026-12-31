@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
-import { withCustom } from '@/data/categories';
+import { library } from '@/data/categories';
 import { COLORS, MAX_PLAYERS, MIN_PLAYERS, usable } from '@/game/engine';
 import { useT } from '@/i18n';
 import { localGame, useLocalGame } from '@/store/local';
@@ -11,7 +11,7 @@ import { SettingsForm } from '@/ui/SettingsForm';
 import { C } from '@/ui/theme';
 
 export default function Setup() {
-  const { t } = useT();
+  const { t, lang } = useT();
   const router = useRouter();
   const { players, local, words } = usePrefs();
   const game = useLocalGame();
@@ -25,7 +25,7 @@ export default function Setup() {
     setName('');
   };
   const noPeople = players.length < MIN_PLAYERS;
-  const noCats = !usable(withCustom(words), local).length;
+  const noCats = !usable(library(words, lang), local).length;
   return (
     <Screen
       title={t('local')}

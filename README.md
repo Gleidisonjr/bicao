@@ -4,13 +4,17 @@ Jogo de festa em que um de vocês não foi convidado. Todos recebem a palavra se
 
 **[Jogar no navegador](https://gleidisonjr.github.io/bicao/)** (computador, iPhone ou Android) · **[Baixar o APK para Android](https://github.com/Gleidisonjr/bicao/releases/latest)**
 
-![Sala online, pista, desenho e resultado](docs/telas.png)
+![Sala, papel de Segurança, última chance e resultado](docs/telas.png)
 
 ## O que tem
 
 - **Três modos:** Palavra, Pergunta (o bicão responde outra, sem saber) e Desenho (um traço por vez no mesmo papel).
 - **Local**, passando um celular de mão em mão, e **online**, com sala por código ou link. No computador, cada aba conta como uma pessoa. De 3 a 12 pessoas.
-- 12 categorias, com 312 palavras com dica e 120 pares de perguntas, em português e inglês. Dá para criar a sua própria lista.
+- **Modo TV:** a TV ou o computador vira telão e os celulares jogam. Entra-se por QR code.
+- **Papéis de festa**, a partir de 5 pessoas: Segurança, Cúmplice e Penetra VIP.
+- **Dossiê da turma:** quem mente melhor, quem tem faro e quem implica com quem.
+- 3.388 palavras em 38 categorias, cada uma com dica e ilustração, e 120 pares de perguntas. Dá para criar a sua própria lista. Em inglês são 312 palavras.
+- Efeitos sonoros próprios.
 - Sem anúncios, sem compras e sem cadastro.
 
 ## Como foi feito
@@ -21,7 +25,8 @@ React Native, Expo e TypeScript. O mesmo código gera o APK e o site.
 | --- | --- |
 | `src/game` | Regras, em funções puras. Os modos local e online usam o mesmo motor. |
 | `src/online` | Cliente MQTT próprio, cifra e salas. |
-| `src/data` | Palavras e perguntas. |
+| `conteudo` | Palavras, dicas e ilustrações, uma por linha. |
+| `src/data` | Perguntas e o conteúdo gerado por `scripts/conteudo.py`. |
 | `src/ui`, `src/app` | Componentes e telas. |
 | `tests` | Regras, conteúdo e uma partida online completa. |
 
@@ -47,4 +52,4 @@ O APK é assinado com a chave de desenvolvimento do Expo: serve para instalar di
 
 ## Licença
 
-MIT. Código, textos e desenhos originais. Nomes de pessoas, filmes e jogos aparecem apenas como palavras para adivinhar.
+MIT. Código, textos, sons e o tucano são originais. As ilustrações das palavras são do [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), da Microsoft, também MIT. Nomes de pessoas, filmes e jogos aparecem apenas como palavras para adivinhar.
