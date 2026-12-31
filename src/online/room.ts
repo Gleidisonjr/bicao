@@ -192,8 +192,12 @@ export class HostRoom implements Room {
     this.set(settle({ ...this.state, players }, this.ctx()));
   }
 
+  private lastTick = Date.now();
   private tick() {
     const now = Date.now();
+    // Aba em segundo plano ou celular bloqueado: quem parou fui eu, não os outros.
+    if (now - this.lastTick > 5000) for (const id of Object.keys(this.seen)) this.seen[id] = now;
+    this.lastTick = now;
     this.seen[this.me] = now;
     const lost = this.state.players.filter((p) => p.online && now - (this.seen[p.id] ?? 0) > GONE);
     if (lost.length) {
@@ -339,6 +343,11 @@ export class GuestRoom implements Room {
     if (mine) {
       this.wasIn = true;
       this.status = 'in';
+      // Responde na chegada também: em segundo plano o navegador atrasa os relógios.
+      if (Date.now() - this.lastPing >= HEARTBEAT - 500) {
+        this.lastPing = Date.now();
+        this.send({ kind: 'ping', seq: 0 });
+      }
       this.role = msg.roles[this.me] ? (openFrom(msg.roles[this.me], host, this.keys) as Role | null) : null;
     } else if (this.wasIn) {
       this.status = 'kicked';
