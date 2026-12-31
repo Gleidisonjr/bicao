@@ -1,0 +1,83 @@
+name: Testar e publicar
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: publicar
+  cancel-in-progress: true
+permissions:
+  contents: write
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx expo install --check
+      - run: npm run typecheck
+      - run: npm test
+      - name: Partida online nos servidores públicos
+        run: npm run test:rede
+      - run: npm run build:web
+      - name: Publicar no gh-pages
+        run: |
+          cd dist
+          git init -qb gh-pages
+          git add -A
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "Site de ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gh-pages
+
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17, cache: gradle }
+      - run: npm ci
+      - run: npx expo prebuild --platform android --no-install
+      - name: Compilar
+        working-directory: android
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a,x86_64
+      - run: mv android/app/build/outputs/apk/release/app-release.apk bicao.apk && ls -lh bicao.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: bicao-apk, path: bicao.apk }
+
+  emulador:
+    needs: apk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: bicao-apk }
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Instalar, abrir e jogar no Android
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          script: python3 scripts/emulador.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: telas-android, path: telas/ }
+
+  release:
+    needs: [web, emulador]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: bicao-apk }
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          tag="v$(node -p "require('./app.json').expo.version")"
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "Bicão $tag" --notes "Baixe o bicao.apk no Android e abra para instalar. No iPhone ou no computador, jogue em https://gleidisonjr.github.io/bicao/"
+          gh release upload "$tag" bicao.apk --clobber

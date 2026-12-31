@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Bicão",
+    "slug": "bicao",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "bicao",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0E2B2E",
+    "ios": { "bundleIdentifier": "com.gleidisonjr.bicao", "supportsTablet": true },
+    "android": {
+      "package": "com.gleidisonjr.bicao",
+      "versionCode": 1,
+      "permissions": ["android.permission.INTERNET", "android.permission.VIBRATE"],
+      "adaptiveIcon": {
+        "backgroundColor": "#7FD6B4",
+        "foregroundImage": "./assets/icon-foreground.png"
+      }
+    },
+    "web": { "output": "single", "bundler": "metro", "favicon": "./assets/favicon.png", "name": "Bicão", "lang": "pt-BR", "themeColor": "#0E2B2E" },
+    "plugins": [
+      "expo-router",
+      "expo-localization",
+      "expo-font",
+      ["expo-splash-screen", { "backgroundColor": "#0E2B2E", "image": "./assets/splash.png", "imageWidth": 220 }]
+    ],
+    "experiments": { "baseUrl": "/bicao" }
+  }
+}
