@@ -1,4 +1,3 @@
-import { getLocales } from 'expo-localization';
 import i18n from 'i18next';
 import { initReactI18next, useTranslation } from 'react-i18next';
 import type { L, Lang } from '@/game/types';
@@ -14,10 +13,9 @@ i18n.use(initReactI18next).init({
   initAsync: false,
 });
 
-/** Português é o padrão; inglês entra se o aparelho estiver em inglês ou se a pessoa escolher. */
+/** Português é o padrão; inglês só quando a pessoa escolhe nos Ajustes. */
 export function applyLang() {
-  const lang = getPrefs().lang ?? (getLocales()[0]?.languageCode === 'en' ? 'en' : 'pt');
-  i18n.changeLanguage(lang);
+  i18n.changeLanguage(getPrefs().lang ?? 'pt');
 }
 export function setLang(lang: Lang) {
   setPrefs({ lang });

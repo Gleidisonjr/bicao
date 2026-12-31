@@ -21,7 +21,6 @@
     "web": { "output": "single", "bundler": "metro", "favicon": "./assets/favicon.png", "name": "Bicão", "lang": "pt-BR", "themeColor": "#0E2B2E" },
     "plugins": [
       "expo-router",
-      "expo-localization",
       "expo-font",
       ["expo-splash-screen", { "backgroundColor": "#0E2B2E", "image": "./assets/splash.png", "imageWidth": 220 }]
     ],
