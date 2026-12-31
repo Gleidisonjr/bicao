@@ -258,7 +258,7 @@ export function Discuss({ state, spoken }: { state: PublicState; spoken: boolean
             <T
               v="show"
               color={left <= 15 ? C.yolk : C.cream}
-              style={{ fontSize: 68, lineHeight: 76, fontVariant: ['tabular-nums'] }}
+              style={{ fontSize: left ? 68 : 40, lineHeight: left ? 76 : 46, fontVariant: ['tabular-nums'] }}
               accessibilityRole="timer"
             >
               {left ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : t('timeUp')}
