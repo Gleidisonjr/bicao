@@ -20,4 +20,8 @@ writeFileSync('dist/.nojekyll', '');
 for (const r of ['404', 'online', 'online/room', 'local/setup', 'local/round', 'how', 'words', 'options']) {
   if (r.includes('/')) mkdirSync('dist/' + r.split('/')[0], { recursive: true });
   writeFileSync(`dist/${r}.html`, html);
+  if (r === 'online') {
+    mkdirSync('dist/online', { recursive: true });
+    writeFileSync('dist/online/index.html', html);
+  }
 }

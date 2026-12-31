@@ -10,7 +10,7 @@
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
-    "test:rede": "tsx tests/rede.ts",
+    "test:rede": "tsx tests/rede.mts",
     "build:web": "expo export --platform web --output-dir dist && node scripts/pages.mjs",
     "icones": "node scripts/icones.mjs"
   },

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
-import Animated, { FadeInDown, useAnimatedStyle, useSharedValue, withSpring, withTiming, ZoomIn } from 'react-native-reanimated';
+import Animated, { FadeInDown, useAnimatedStyle, useSharedValue, withTiming, ZoomIn } from 'react-native-reanimated';
 import { MAX_TEXT } from '@/game/engine';
 import type { L, Player, PublicState, QuestionKind, Role } from '@/game/types';
 import { useT } from '@/i18n';
@@ -16,7 +16,10 @@ type People = { players: Player[] };
 // No navegador do celular, segurar abriria o menu de contexto.
 const noMenu = { onContextMenu: (e: { preventDefault?: () => void }) => e.preventDefault?.() } as object;
 
-/** Convite fechado: só mostra o conteúdo enquanto o dedo segura. */
+/**
+ * Convite fechado: só mostra o conteúdo enquanto o dedo segura.
+ * O papel tem a mesma cor para todos, para o brilho da tela não denunciar o bicão.
+ */
 export function RoleCard({ role, players, onOpened }: { role: Role; players: Player[]; onOpened: () => void }) {
   const { t, l } = useT();
   const [open, setOpen] = useState(false);
@@ -24,7 +27,7 @@ export function RoleCard({ role, players, onOpened }: { role: Role; players: Pla
   const cover = useAnimatedStyle(() => ({ transform: [{ translateY: `${-101 * lift.value}%` }] }));
   const show = () => {
     setOpen(true);
-    lift.value = withSpring(1, { damping: 18, stiffness: 160 });
+    lift.value = withTiming(1, { duration: 240 });
     buzz.open();
   };
   const hide = () => {
@@ -44,17 +47,17 @@ export function RoleCard({ role, players, onOpened }: { role: Role; players: Pla
       style={[s.card, noSelect]}
     >
       <View
-        style={[s.inside, { backgroundColor: role.impostor ? C.red : C.cream }]}
+        style={s.inside}
         aria-hidden={!open}
         importantForAccessibility={open ? 'yes' : 'no-hide-descendants'}
       >
         {open && role.impostor ? (
           <>
             <Bird color={C.ink} big size={92} />
-            <T v="show" center color="#FFFFFF">
+            <T v="show" center color={C.redDark}>
               {t('youAreOut')}
             </T>
-            <T center color="#FFFFFF">
+            <T center color={C.inkSoft}>
               {t('outText')}
             </T>
             {role.category ? <Fact label={t('categoryIs')} value={l(role.category)} /> : null}
@@ -95,10 +98,10 @@ export function RoleCard({ role, players, onOpened }: { role: Role; players: Pla
 
 const Fact = ({ label, value }: { label: string; value: string }) => (
   <View style={s.fact}>
-    <T v="small" color="#FFFFFF" center>
+    <T v="small" color={C.inkSoft} center>
       {label}
     </T>
-    <T v="strong" color="#FFFFFF" center style={{ fontSize: 20, lineHeight: 26 }}>
+    <T v="strong" color={C.ink} center style={{ fontSize: 20, lineHeight: 26 }}>
       {value}
     </T>
   </View>
@@ -454,7 +457,7 @@ const s = StyleSheet.create({
   seal: { width: 150, height: 150, borderRadius: 75, backgroundColor: C.beak, alignItems: 'center', justifyContent: 'center', paddingLeft: 6 },
   fact: { alignItems: 'center' },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  note: { width: '18%', flexGrow: 1, minHeight: 48, borderRadius: 10, backgroundColor: C.creamDim, alignItems: 'center', justifyContent: 'center' },
+  note: { width: '17%', flexGrow: 1, minHeight: 48, borderRadius: 10, backgroundColor: C.creamDim, alignItems: 'center', justifyContent: 'center' },
   said: { flexDirection: 'row', gap: 12, alignItems: 'center' },
   bar: { height: 8, borderRadius: 4, backgroundColor: C.line, overflow: 'hidden' },
   fill: { height: 8, borderRadius: 4, backgroundColor: C.beak },

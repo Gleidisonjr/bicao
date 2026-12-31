@@ -70,7 +70,7 @@ export default function RoomScreen() {
   const move = session.get()!.move.bind(session.get());
 
   const share = async () => {
-    const message = t('shareText', { code, url: `${SITE}/online?sala=${code}` });
+    const message = t('shareText', { code, url: `${SITE}/?sala=${code}` });
     if (Platform.OS !== 'web') return void Share.share({ message }).catch(() => {});
     if (typeof navigator !== 'undefined' && 'share' in navigator && /Mobi/.test(navigator.userAgent))
       return void navigator.share({ text: message }).catch(() => {});

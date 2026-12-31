@@ -1,5 +1,5 @@
 import Icon from '@expo/vector-icons/MaterialCommunityIcons';
-import { useRouter } from 'expo-router';
+import { Redirect, useLocalSearchParams, useRouter } from 'expo-router';
 import { Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useT } from '@/i18n';
 import { Toucan } from '@/ui/Bird';
@@ -11,8 +11,11 @@ export default function Home() {
   const { t } = useT();
   const router = useRouter();
   const win = useWindowDimensions();
+  const { sala } = useLocalSearchParams<{ sala?: string }>();
   const width = Math.min(win.width, 520);
   const bird = Math.min(width * 0.94, (win.height - 430) / 0.62, 460);
+  // Link de convite: abre direto na entrada da sala.
+  if (sala) return <Redirect href={{ pathname: '/online', params: { sala } }} />;
   return (
     <Screen
       scroll={false}
