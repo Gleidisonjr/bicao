@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { existsSync, readFileSync } from 'node:fs';
 import { CATEGORIES, library } from '../src/data/categories';
-import { currentTurn, defaultSettings, newGame, publicView, reduce, roleOf, settle, startRound, tally, toLobby } from '../src/game/engine';
+import { byForm, currentTurn, defaultSettings, newGame, publicView, reduce, roleOf, settle, startRound, tally, toLobby } from '../src/game/engine';
 import { awards, emptyDossier, record } from '../src/store/dossier';
 import type { GameState, Settings } from '../src/game/types';
 
@@ -62,6 +62,23 @@ test('chute certo rouba a vitória', () => {
   s = reduce(s, { type: 'accuse', targets: s.impostors }, ctx);
   s = reduce(s, { type: 'guess', by: s.impostors[0], index: s.options.findIndex((o) => o.pt === s.secret!.word!.pt) }, ctx);
   assert.equal(s.outcome!.reason, 'guessed');
+});
+
+test('tipo de palavra: simples não traz expressões, compostas só traz expressões', () => {
+  const names = ['celebrities', 'movies', 'heroes'];
+  const simple = byForm(CATEGORIES, 'simple');
+  const compound = byForm(CATEGORIES, 'compound');
+  for (const c of simple) {
+    assert.ok(c.words.length >= 6, `${c.id}: ${c.words.length}`);
+    if (!names.includes(c.id)) for (const w of c.words) assert.ok(!w.word.pt.includes(' '), w.word.pt);
+  }
+  for (const c of compound) if (!names.includes(c.id)) for (const w of c.words) assert.ok(w.word.pt.includes(' '), w.word.pt);
+  const cats = CATEGORIES.filter((c) => !names.includes(c.id)).map((c) => c.id);
+  for (let i = 0; i < 300; i++) {
+    const s = start(6, { categories: cats, vip: true });
+    for (const o of [s.secret!.word!, s.secret!.decoy, ...s.options]) assert.ok(!o || !o.pt.includes(' '), o?.pt);
+  }
+  assert.equal(byForm(library([{ word: 'Kart do Ricardo', hint: '' }], 'pt'), 'simple').at(-1)!.words.length, 1);
 });
 
 test('papéis de festa: distribuição, segredos e pontos', () => {
@@ -178,7 +195,7 @@ test('queda de jogador não trava a partida', () => {
 });
 
 test('não repete conteúdo até acabar, e limita os bicões', () => {
-  let s = start(3, { categories: ['food'], impostors: 5 });
+  let s = start(3, { categories: ['food'], impostors: 5, words: 'all' });
   assert.equal(s.impostors.length, 1);
   const seen = new Set<string>();
   for (let i = 0; i < CATEGORIES.find((c) => c.id === 'food')!.words.length; i++) {

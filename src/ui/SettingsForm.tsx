@@ -1,7 +1,7 @@
 import Icon from '@expo/vector-icons/MaterialCommunityIcons';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { library } from '@/data/categories';
-import { maxImpostors, SPECIALS_FROM } from '@/game/engine';
+import { byForm, maxImpostors, SPECIALS_FROM } from '@/game/engine';
 import type { Mode, Settings } from '@/game/types';
 import { useT } from '@/i18n';
 import { usePrefs } from '@/store/prefs';
@@ -22,7 +22,7 @@ export function SettingsForm({
 }) {
   const { t, l, lang } = useT();
   const { words } = usePrefs();
-  const cats = library(words, lang).filter((c) => value.mode !== 'question' || c.questions.length);
+  const cats = byForm(library(words, lang), value.words).filter((c) => (value.mode === 'question' ? c.questions : c.words).length);
   const set = (p: Partial<Settings>) => onChange({ ...value, ...p });
   const max = Math.max(1, Math.min(3, maxImpostors(players)));
   const all = cats.every((c) => value.categories.includes(c.id));
@@ -38,6 +38,17 @@ export function SettingsForm({
         />
         <T v="small">{t(`modeSub.${value.mode}`)}</T>
       </Section>
+
+      {!question ? (
+        <Section title={t('wordForm')}>
+          <Choice<Settings['words']>
+            value={value.words}
+            onChange={(w) => set({ words: w })}
+            options={(['simple', 'compound', 'all'] as const).map((w) => ({ value: w, label: t(`wordForms.${w}`) }))}
+          />
+          <T v="small">{t(`wordFormSub.${value.words}`)}</T>
+        </Section>
+      ) : null}
 
       <Section
         title={t('categories')}

@@ -12,6 +12,7 @@ export const SPECIALS_FROM = 5;
 export const defaultSettings: Settings = {
   mode: 'word',
   categories: [],
+  words: 'simple',
   impostors: 1,
   hint: true,
   showCategory: true,
@@ -61,8 +62,14 @@ function emptyRound() {
   };
 }
 
+/** Tira das categorias as palavras do tipo que a turma não quer. */
+export const byForm = (categories: Category[], form: Settings['words']) =>
+  form === 'simple' || form === 'compound'
+    ? categories.map((c) => ({ ...c, words: c.words.filter((w) => !w.form || w.form === form) }))
+    : categories;
+
 export const usable = (categories: Category[], settings: Settings) =>
-  categories.filter(
+  byForm(categories, settings.words).filter(
     (c) => settings.categories.includes(c.id) && (settings.mode === 'question' ? c.questions : c.words).length > 0,
   );
 

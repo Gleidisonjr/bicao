@@ -40,6 +40,13 @@ export default {
   secretVoteSub: 'O celular passa de mão em mão. Desligado, o grupo aponta junto.',
   typedClues: 'Pistas escritas',
   typedCluesSub: 'Desligado, vocês falam por voz ou ao vivo.',
+  wordForm: 'Tipo de palavra',
+  wordForms: { simple: 'Simples', compound: 'Compostas', all: 'Todas' },
+  wordFormSub: {
+    simple: 'Uma palavra só, como Capivara ou Guarda-chuva. Nomes de famosos, filmes e heróis entram inteiros.',
+    compound: 'Expressões, como Grupo da família ou Pão na chapa. Mais difícil.',
+    all: 'Simples e compostas misturadas.',
+  },
   wordCount: '{{n}} palavras nas categorias escolhidas',
   roles: 'Papéis de festa',
   rolesFrom: 'Entram a partir de {{n}} pessoas.',

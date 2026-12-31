@@ -7,7 +7,9 @@ export type Pic = L & { art?: number[] };
 export type Mode = 'word' | 'question' | 'draw';
 export type QuestionKind = 'text' | 'score' | 'emoji';
 
-export type Word = { id: string; word: Pic; hint: L; ptOnly?: boolean };
+export type Word = { id: string; word: Pic; hint: L; ptOnly?: boolean; form?: WordForm };
+/** simple: uma palavra só; compound: expressão; sem valor (nomes próprios, lista da turma): entra sempre. */
+export type WordForm = 'simple' | 'compound';
 /** Papéis de festa: sempre entre os convidados. */
 export type Special = 'guard' | 'ally' | 'vip';
 export type QuestionPair = { id: string; kind: QuestionKind; real: L; fake: L };
@@ -22,6 +24,7 @@ export type Category = {
 export type Settings = {
   mode: Mode;
   categories: string[];
+  words: WordForm | 'all';
   impostors: number;
   /** O bicão recebe uma dica (palavra e desenho). */
   hint: boolean;

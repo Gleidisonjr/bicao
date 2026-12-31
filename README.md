@@ -13,7 +13,7 @@ Jogo de festa em que um de vocês não foi convidado. Todos recebem a palavra se
 - **Modo TV:** a TV ou o computador vira telão e os celulares jogam. Entra-se por QR code.
 - **Papéis de festa**, a partir de 5 pessoas: Segurança, Cúmplice e Penetra VIP.
 - **Dossiê da turma:** quem mente melhor, quem tem faro e quem implica com quem.
-- 3.388 palavras em 38 categorias, cada uma com dica e ilustração, e 120 pares de perguntas. Dá para criar a sua própria lista. Em inglês são 312 palavras.
+- 3.388 palavras em 38 categorias, cada uma com dica e ilustração, com filtro para jogar só com palavras simples, só com expressões ou com todas, e 120 pares de perguntas. Dá para criar a sua própria lista. Em inglês são 312 palavras.
 - Efeitos sonoros próprios.
 - Sem anúncios, sem compras e sem cadastro.
 

@@ -42,6 +42,13 @@ const en: typeof pt = {
   secretVoteSub: 'The phone is passed around. When off, the group points together.',
   typedClues: 'Written clues',
   typedCluesSub: 'When off, you talk on a call or in person.',
+  wordForm: 'Word type',
+  wordForms: { simple: 'Single', compound: 'Phrases', all: 'All' },
+  wordFormSub: {
+    simple: 'One word only, like Mirror. Names of celebrities, movies and heroes come in full.',
+    compound: 'Phrases, like Birthday cake. Harder.',
+    all: 'Single words and phrases mixed.',
+  },
   wordCount: '{{n}} words in the chosen categories',
   roles: 'Party roles',
   rolesFrom: 'They join from {{n}} people up.',
